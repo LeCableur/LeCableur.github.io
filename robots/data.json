@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated_at": "2026-11-28T00:39:58+01:00",
- "updated_label": "28/11/2026 à 00:39 (heure de Paris)",
+ "updated_at": "2026-11-29T00:36:25+01:00",
+ "updated_label": "29/11/2026 à 00:36 (heure de Paris)",
  "periodes": [
   {
    "id": "jour",
    "label": "Aujourd'hui",
-   "depuis": "2026-11-28"
+   "depuis": "2026-11-29"
   },
   {
    "id": "semaine",
@@ -24,7 +24,7 @@
    "depuis": "2026-01-01"
   }
  ],
- "tour_lue_le": "2026-11-28T00:39:54+01:00",
+ "tour_lue_le": "2026-11-29T00:36:21+01:00",
  "mt5": [
   {
    "nom": "Swing",
@@ -287,6 +287,12 @@
      {
       "jour": "2026-11-28",
       "lu_le": "2026-11-28T00:39:54+01:00",
+      "solde": 2971.2,
+      "equite": 2994.27
+     },
+     {
+      "jour": "2026-11-29",
+      "lu_le": "2026-11-29T00:36:21+01:00",
       "solde": 2971.2,
       "equite": 2994.27
      }
@@ -587,6 +593,12 @@
      {
       "jour": "2026-11-28",
       "lu_le": "2026-11-28T00:39:54+01:00",
+      "solde": 3005.94,
+      "equite": 3005.94
+     },
+     {
+      "jour": "2026-11-29",
+      "lu_le": "2026-11-29T00:36:21+01:00",
       "solde": 3005.94,
       "equite": 3005.94
      }
@@ -968,6 +980,12 @@
       "lu_le": "2026-11-28T00:39:54+01:00",
       "solde": 2925.51,
       "equite": 2925.51
+     },
+     {
+      "jour": "2026-11-29",
+      "lu_le": "2026-11-29T00:36:21+01:00",
+      "solde": 2925.51,
+      "equite": 2925.51
      }
     ],
     "trades": [
@@ -1055,7 +1073,7 @@
    "positions": 1,
    "positions_detail": null,
    "simulation": false,
-   "dernier_passage": "28/11/2026 00:39",
+   "dernier_passage": "29/11/2026 00:36",
    "stats": {
     "jour": {
      "trades": 0,
@@ -1354,6 +1372,12 @@
       "lu_le": "2026-11-28T00:39:54+01:00",
       "solde": 3137.77,
       "equite": 3171.88
+     },
+     {
+      "jour": "2026-11-29",
+      "lu_le": "2026-11-29T00:36:21+01:00",
+      "solde": 3137.77,
+      "equite": 3171.88
      }
     ],
     "trades": [
@@ -1494,7 +1518,7 @@
    "desc": "Robot Gemini sur la tour (cotes Winamax)",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "28/11/2026 00:07 (Paris)",
+   "dernier_passage": "29/11/2026 00:07 (Paris)",
    "ok": true,
    "stats": {
     "jour": {
@@ -1509,69 +1533,69 @@
      "roi": null
     },
     "semaine": {
-     "paris": 36,
-     "gagnes": 13,
-     "perdus": 12,
-     "annules": 1,
-     "attente": 10,
-     "mise": 2720.0,
-     "mise_reglee": 1870.0,
-     "net": -392.0,
-     "roi": -20.96
+     "paris": 42,
+     "gagnes": 17,
+     "perdus": 13,
+     "annules": 3,
+     "attente": 9,
+     "mise": 3262.0,
+     "mise_reglee": 2512.0,
+     "net": -357.0,
+     "roi": -14.21
     },
     "mois": {
-     "paris": 170,
-     "gagnes": 76,
-     "perdus": 48,
-     "annules": 36,
-     "attente": 10,
-     "mise": 13552.0,
-     "mise_reglee": 12702.0,
-     "net": -1616.0,
-     "roi": -12.72
+     "paris": 176,
+     "gagnes": 80,
+     "perdus": 49,
+     "annules": 38,
+     "attente": 9,
+     "mise": 14094.0,
+     "mise_reglee": 13344.0,
+     "net": -1581.0,
+     "roi": -11.85
     },
     "annee": {
-     "paris": 170,
-     "gagnes": 76,
-     "perdus": 48,
-     "annules": 36,
-     "attente": 10,
-     "mise": 13552.0,
-     "mise_reglee": 12702.0,
-     "net": -1616.0,
-     "roi": -12.72
+     "paris": 176,
+     "gagnes": 80,
+     "perdus": 49,
+     "annules": 38,
+     "attente": 9,
+     "mise": 14094.0,
+     "mise_reglee": 13344.0,
+     "net": -1581.0,
+     "roi": -11.85
     },
     "total": {
-     "paris": 170,
-     "gagnes": 76,
-     "perdus": 48,
-     "annules": 36,
-     "attente": 10,
-     "mise": 13552.0,
-     "mise_reglee": 12702.0,
-     "net": -1616.0,
-     "roi": -12.72
+     "paris": 176,
+     "gagnes": 80,
+     "perdus": 49,
+     "annules": 38,
+     "attente": 9,
+     "mise": 14094.0,
+     "mise_reglee": 13344.0,
+     "net": -1581.0,
+     "roi": -11.85
     }
    },
    "detail": {
     "resume": {
-     "nb": 170,
-     "gagnes": 76,
-     "perdus": 48,
-     "annules": 36,
-     "attente": 10,
-     "mise": 13552.0,
-     "mise_reglee": 12702.0,
-     "net": -1616.0,
-     "roi": -12.72,
-     "winrate": 61
+     "nb": 176,
+     "gagnes": 80,
+     "perdus": 49,
+     "annules": 38,
+     "attente": 9,
+     "mise": 14094.0,
+     "mise_reglee": 13344.0,
+     "net": -1581.0,
+     "roi": -11.85,
+     "winrate": 62
     },
     "serie": {
      "type": "Perdu",
      "n": 1
     },
     "serie_jours": {
-     "type": "positif",
+     "type": "négatif",
      "n": 1
     },
     "courbe": [
@@ -1677,7 +1701,11 @@
      },
      {
       "t": "2026-11-27",
-      "v": -1616.0
+      "v": -1583.0
+     },
+     {
+      "t": "2026-11-28",
+      "v": -1581.0
      }
     ],
     "courbe_type": "net cumulé",
@@ -1685,12 +1713,20 @@
     "cagnotte": null,
     "par_jour": [
      {
+      "jour": "2026-11-28",
+      "nb": 6,
+      "mise": 542.0,
+      "net": 2.0,
+      "regles": 3,
+      "attente": 3
+     },
+     {
       "jour": "2026-11-27",
       "nb": 6,
       "mise": 542.0,
-      "net": -60.0,
-      "regles": 3,
-      "attente": 3
+      "net": -27.0,
+      "regles": 5,
+      "attente": 1
      },
      {
       "jour": "2026-11-26",
@@ -1713,8 +1749,8 @@
       "nb": 6,
       "mise": 612.0,
       "net": -216.0,
-      "regles": 4,
-      "attente": 2
+      "regles": 6,
+      "attente": 0
      },
      {
       "jour": "2026-11-23",
@@ -1896,67 +1932,67 @@
     "par_sport": [
      {
       "sport": "Football",
-      "nb": 36,
-      "gagnes": 20,
+      "nb": 37,
+      "gagnes": 22,
       "perdus": 12,
       "annules": 3,
-      "attente": 1,
-      "mise": 2540.0,
-      "mise_reglee": 2440.0,
-      "net": -238.1,
-      "roi": -9.76,
-      "winrate": 62
+      "attente": 0,
+      "mise": 2640.0,
+      "mise_reglee": 2640.0,
+      "net": -189.1,
+      "roi": -7.16,
+      "winrate": 65
      },
      {
       "sport": "Hockey",
-      "nb": 31,
+      "nb": 32,
       "gagnes": 9,
       "perdus": 5,
-      "annules": 14,
+      "annules": 15,
       "attente": 3,
-      "mise": 2230.0,
-      "mise_reglee": 1980.0,
+      "mise": 2330.0,
+      "mise_reglee": 2080.0,
       "net": -17.1,
-      "roi": -0.86,
+      "roi": -0.82,
       "winrate": 64
      },
      {
       "sport": "Basket",
-      "nb": 30,
-      "gagnes": 12,
+      "nb": 31,
+      "gagnes": 13,
       "perdus": 4,
       "annules": 11,
       "attente": 3,
-      "mise": 2200.0,
-      "mise_reglee": 2000.0,
-      "net": -77.0,
-      "roi": -3.85,
-      "winrate": 75
+      "mise": 2300.0,
+      "mise_reglee": 2100.0,
+      "net": -59.0,
+      "roi": -2.81,
+      "winrate": 76
      },
      {
       "sport": "PMU",
-      "nb": 29,
-      "gagnes": 15,
+      "nb": 30,
+      "gagnes": 16,
       "perdus": 13,
       "annules": 1,
       "attente": 0,
-      "mise": 2400.0,
-      "mise_reglee": 2400.0,
-      "net": -95.0,
-      "roi": -3.96,
-      "winrate": 54
+      "mise": 2500.0,
+      "mise_reglee": 2500.0,
+      "net": -85.0,
+      "roi": -3.4,
+      "winrate": 55
      },
      {
       "sport": "Tennis",
-      "nb": 27,
+      "nb": 28,
       "gagnes": 14,
       "perdus": 3,
-      "annules": 7,
+      "annules": 8,
       "attente": 3,
-      "mise": 2600.0,
-      "mise_reglee": 2300.0,
+      "mise": 2700.0,
+      "mise_reglee": 2400.0,
       "net": -18.0,
-      "roi": -0.78,
+      "roi": -0.75,
       "winrate": 82
      },
      {
@@ -1974,15 +2010,15 @@
      },
      {
       "sport": "Quinté+ 7 chevaux",
-      "nb": 2,
+      "nb": 3,
       "gagnes": 0,
-      "perdus": 2,
+      "perdus": 3,
       "annules": 0,
       "attente": 0,
-      "mise": 84.0,
-      "mise_reglee": 84.0,
-      "net": -54.0,
-      "roi": -64.29,
+      "mise": 126.0,
+      "mise_reglee": 126.0,
+      "net": -96.0,
+      "roi": -76.19,
       "winrate": 0
      },
      {
@@ -2000,6 +2036,84 @@
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "Quinté+ 7 chevaux",
+      "competition": "VINCENNES - Quinté+ R1C4",
+      "match": "R1C4 VINCENNES - PRIX D'ORAISON",
+      "pari": "Quinté+ combiné 7 chevaux (21 x 2 €) : 1 MASTER PIT - 10 MARTIN DOL - 7 MOJI DE VANDEL - 6 MIRABILIS VRIE - 9 MOSCATO SHOW - 4 MEC DE MUTRECY - 8 MERGINIO (Quinté+ combiné 7)",
+      "cote": null,
+      "mise": 42.0,
+      "statut": "Perdu",
+      "net": -42.0,
+      "retour": 0.0,
+      "resultat": "arrivee 7-10-5-12-4 ; 3/5 des 5 premiers dans mes 7 ; aucune combinaison payee ; retour 0.00 EUR pour 42 EUR"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Hockey",
+      "competition": "EHL",
+      "match": "Storhamar - Nidaros Hockey",
+      "pari": "Storhamar (Résultat) (simple)",
+      "cote": 1.17,
+      "mise": 100.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Basket",
+      "competition": "NBA",
+      "match": "Chicago Bulls - Indiana Pacers",
+      "pari": "Chicago Bulls (Vainqueur) (simple)",
+      "cote": 1.54,
+      "mise": 100.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": null
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Tennis",
+      "competition": "Finals",
+      "match": "Cameron Norrie - Rafael Jodar",
+      "pari": "R. Jodar (Vainqueur) (simple)",
+      "cote": 1.3,
+      "mise": 100.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "LYON-PARILLY (FRA)",
+      "match": "R2C1 LYON-PARILLY - PRIX JULES MORGAN",
+      "pari": "Simple placé n1 LAZZAR (Simple gagnant / simple placé) (simple)",
+      "cote": null,
+      "mise": 100.0,
+      "statut": "Gagné",
+      "net": 10.0,
+      "retour": 110.0,
+      "resultat": "arrivée 4-7-1-2-5 ; rapport 1.10 € pour 1 €"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "match": "Hertha Berlin - Karlsruhe",
+      "pari": "Hertha (Résultat) (simple)",
+      "cote": 1.34,
+      "mise": 100.0,
+      "statut": "Gagné",
+      "net": 34.0,
+      "retour": 134.0,
+      "resultat": "4:0"
+     },
      {
       "date": "2026-11-27",
       "sport": "Quinté+ 7 chevaux",
@@ -2034,10 +2148,10 @@
       "pari": "Detroit Pistons (Vainqueur) (simple)",
       "cote": 1.18,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Gagné",
+      "net": 18.0,
+      "retour": 118.0,
+      "resultat": "113:98"
      },
      {
       "date": "2026-11-27",
@@ -2073,10 +2187,10 @@
       "pari": "Al-Qadsiah (Résultat) (simple)",
       "cote": 1.15,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Gagné",
+      "net": 15.0,
+      "retour": 115.0,
+      "resultat": "2-0"
      },
      {
       "date": "2026-11-26",
@@ -2294,10 +2408,10 @@
       "pari": "Eisbaren (Résultat) (simple)",
       "cote": 1.29,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 100.0,
+      "resultat": null
      },
      {
       "date": "2026-11-24",
@@ -2320,10 +2434,10 @@
       "pari": "République Tchèque (Vainqueur) (simple)",
       "cote": 1.1,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 100.0,
+      "resultat": null
      },
      {
       "date": "2026-11-24",
@@ -4219,7 +4333,7 @@
    "desc": "Tous sports sur la tour, 100 € par sport et par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "28/11/2026 00:33 (Paris)",
+   "dernier_passage": "29/11/2026 00:33 (Paris)",
    "ok": true,
    "stats": {
     "jour": {
@@ -4234,70 +4348,70 @@
      "roi": null
     },
     "semaine": {
-     "paris": 24,
+     "paris": 26,
      "gagnes": 12,
-     "perdus": 12,
+     "perdus": 14,
      "annules": 0,
      "attente": 0,
-     "mise": 1200.0,
-     "mise_reglee": 1200.0,
-     "net": -83.5,
-     "roi": -6.96
+     "mise": 1300.0,
+     "mise_reglee": 1300.0,
+     "net": -183.5,
+     "roi": -14.12
     },
     "mois": {
-     "paris": 214,
+     "paris": 216,
      "gagnes": 96,
-     "perdus": 59,
+     "perdus": 61,
      "annules": 59,
      "attente": 0,
-     "mise": 10800.0,
-     "mise_reglee": 10800.0,
-     "net": -274.5,
-     "roi": -2.54
+     "mise": 10900.0,
+     "mise_reglee": 10900.0,
+     "net": -374.5,
+     "roi": -3.44
     },
     "annee": {
-     "paris": 214,
+     "paris": 216,
      "gagnes": 96,
-     "perdus": 59,
+     "perdus": 61,
      "annules": 59,
      "attente": 0,
-     "mise": 10800.0,
-     "mise_reglee": 10800.0,
-     "net": -274.5,
-     "roi": -2.54
+     "mise": 10900.0,
+     "mise_reglee": 10900.0,
+     "net": -374.5,
+     "roi": -3.44
     },
     "total": {
-     "paris": 214,
+     "paris": 216,
      "gagnes": 96,
-     "perdus": 59,
+     "perdus": 61,
      "annules": 59,
      "attente": 0,
-     "mise": 10800.0,
-     "mise_reglee": 10800.0,
-     "net": -274.5,
-     "roi": -2.54
+     "mise": 10900.0,
+     "mise_reglee": 10900.0,
+     "net": -374.5,
+     "roi": -3.44
     }
    },
    "detail": {
     "resume": {
-     "nb": 214,
+     "nb": 216,
      "gagnes": 96,
-     "perdus": 59,
+     "perdus": 61,
      "annules": 59,
      "attente": 0,
-     "mise": 10800.0,
-     "mise_reglee": 10800.0,
-     "net": -274.5,
-     "roi": -2.54,
-     "winrate": 62
+     "mise": 10900.0,
+     "mise_reglee": 10900.0,
+     "net": -374.5,
+     "roi": -3.44,
+     "winrate": 61
     },
     "serie": {
      "type": "Perdu",
-     "n": 1
+     "n": 3
     },
     "serie_jours": {
      "type": "négatif",
-     "n": 1
+     "n": 2
     },
     "courbe": [
      {
@@ -4403,12 +4517,24 @@
      {
       "t": "2026-11-27",
       "v": 3725.5
+     },
+     {
+      "t": "2026-11-28",
+      "v": 3625.5
      }
     ],
     "courbe_type": "cagnotte",
     "depart": 4000.0,
-    "cagnotte": 3725.5,
+    "cagnotte": 3625.5,
     "par_jour": [
+     {
+      "jour": "2026-11-28",
+      "nb": 2,
+      "mise": 100.0,
+      "net": -100.0,
+      "regles": 2,
+      "attente": 0
+     },
      {
       "jour": "2026-11-27",
       "nb": 2,
@@ -4621,16 +4747,16 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 51,
+      "nb": 53,
       "gagnes": 29,
-      "perdus": 22,
+      "perdus": 24,
       "annules": 0,
       "attente": 0,
-      "mise": 2500.0,
-      "mise_reglee": 2500.0,
-      "net": 112.0,
-      "roi": 4.48,
-      "winrate": 57
+      "mise": 2600.0,
+      "mise_reglee": 2600.0,
+      "net": 12.0,
+      "roi": 0.46,
+      "winrate": 55
      },
      {
       "sport": "Foot",
@@ -4686,6 +4812,32 @@
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C2 LYON-PARILLY",
+      "match": "PRIX MARINA JACQUIN (plat, 2000 m, 7 partants)",
+      "pari": "Simple gagnant (G<num>) ou simple place (P<num>) : Simple place n7 ALTOSTRATUS",
+      "cote": 0.0,
+      "mise": 50.0,
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C4 VINCENNES",
+      "match": "PRIX D'ORAISON (attele, 2700 m, 16 partants)",
+      "pari": "Simple gagnant (G<num>) ou simple place (P<num>) : Simple place n1 MASTER PIT",
+      "cote": 0.0,
+      "mise": 50.0,
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "n1 hors des places"
+     },
      {
       "date": "2026-11-27",
       "sport": "PMU",
@@ -7477,7 +7629,7 @@
    "desc": "Scores exacts (1 score par match), 100 € fictifs par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "27/11/2026 23:55",
+   "dernier_passage": "28/11/2026 23:55",
    "ok": true,
    "stats": {
     "jour": {
@@ -7492,61 +7644,61 @@
      "roi": null
     },
     "semaine": {
-     "paris": 11,
+     "paris": 13,
      "gagnes": 1,
      "perdus": 2,
-     "annules": 1,
-     "attente": 7,
-     "mise": 500.0,
-     "mise_reglee": 200.0,
+     "annules": 4,
+     "attente": 6,
+     "mise": 600.0,
+     "mise_reglee": 300.0,
      "net": -74.0,
-     "roi": -37.0
+     "roi": -24.67
     },
     "mois": {
-     "paris": 33,
+     "paris": 35,
      "gagnes": 9,
      "perdus": 6,
-     "annules": 11,
-     "attente": 7,
-     "mise": 1400.0,
-     "mise_reglee": 1100.0,
+     "annules": 14,
+     "attente": 6,
+     "mise": 1500.0,
+     "mise_reglee": 1200.0,
      "net": 60.6,
-     "roi": 5.51
+     "roi": 5.05
     },
     "annee": {
-     "paris": 33,
+     "paris": 35,
      "gagnes": 9,
      "perdus": 6,
-     "annules": 11,
-     "attente": 7,
-     "mise": 1400.0,
-     "mise_reglee": 1100.0,
+     "annules": 14,
+     "attente": 6,
+     "mise": 1500.0,
+     "mise_reglee": 1200.0,
      "net": 60.6,
-     "roi": 5.51
+     "roi": 5.05
     },
     "total": {
-     "paris": 33,
+     "paris": 35,
      "gagnes": 9,
      "perdus": 6,
-     "annules": 11,
-     "attente": 7,
-     "mise": 1400.0,
-     "mise_reglee": 1100.0,
+     "annules": 14,
+     "attente": 6,
+     "mise": 1500.0,
+     "mise_reglee": 1200.0,
      "net": 60.6,
-     "roi": 5.51
+     "roi": 5.05
     }
    },
    "detail": {
     "resume": {
-     "nb": 33,
+     "nb": 35,
      "gagnes": 9,
      "perdus": 6,
-     "annules": 11,
-     "attente": 7,
-     "mise": 1400.0,
-     "mise_reglee": 1100.0,
+     "annules": 14,
+     "attente": 6,
+     "mise": 1500.0,
+     "mise_reglee": 1200.0,
      "net": 60.6,
-     "roi": 5.51,
+     "roi": 5.05,
      "winrate": 60
     },
     "serie": {
@@ -7554,8 +7706,8 @@
      "n": 2
     },
     "serie_jours": {
-     "type": "positif",
-     "n": 2
+     "type": "nul",
+     "n": 1
     },
     "courbe": [
      {
@@ -7599,6 +7751,10 @@
       "v": 160.6
      },
      {
+      "t": "2026-11-24",
+      "v": 160.6
+     },
+     {
       "t": "2026-11-25",
       "v": 110.6
      },
@@ -7611,6 +7767,14 @@
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-11-28",
+      "nb": 2,
+      "mise": 100.0,
+      "net": 0.0,
+      "regles": 0,
+      "attente": 2
+     },
      {
       "jour": "2026-11-27",
       "nb": 2,
@@ -7640,8 +7804,8 @@
       "nb": 3,
       "mise": 100.0,
       "net": 0.0,
-      "regles": 0,
-      "attente": 3
+      "regles": 3,
+      "attente": 0
      },
      {
       "jour": "2026-11-23",
@@ -7727,15 +7891,15 @@
     "par_sport": [
      {
       "sport": "Volley",
-      "nb": 20,
+      "nb": 22,
       "gagnes": 2,
       "perdus": 3,
-      "annules": 8,
-      "attente": 7,
-      "mise": 883.0,
-      "mise_reglee": 583.0,
+      "annules": 11,
+      "attente": 6,
+      "mise": 983.0,
+      "mise_reglee": 683.0,
       "net": -69.0,
-      "roi": -11.84,
+      "roi": -10.1,
       "winrate": 40
      },
      {
@@ -7766,6 +7930,32 @@
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "Volley",
+      "competition": "1. Bundesliga (F)",
+      "match": "Dresdner SC (F) - VC Wiesbaden (F)",
+      "pari": "Score exact 3-0",
+      "cote": 2.35,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Volley",
+      "competition": "Efeler Ligi",
+      "match": "Galatasaray - Gaziantep Genclik Spor",
+      "pari": "Score exact 3-0",
+      "cote": 2.1,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
      {
       "date": "2026-11-27",
       "sport": "Volley",
@@ -7852,10 +8042,10 @@
       "pari": "Score exact 3-0",
       "cote": 2.5,
       "mise": 25.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 25.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-24",
@@ -7865,10 +8055,10 @@
       "pari": "Score exact 0-3",
       "cote": 1.96,
       "mise": 35.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 35.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-24",
@@ -7878,10 +8068,10 @@
       "pari": "Score exact 0-3",
       "cote": 1.52,
       "mise": 40.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 40.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-23",
@@ -8204,7 +8394,7 @@
    "desc": "Scores exacts (1 score par match), 100 € fictifs par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "27/11/2026 23:50",
+   "dernier_passage": "28/11/2026 23:50",
    "ok": true,
    "stats": {
     "jour": {
@@ -8219,61 +8409,61 @@
      "roi": null
     },
     "semaine": {
-     "paris": 8,
+     "paris": 10,
      "gagnes": 1,
      "perdus": 1,
-     "annules": 0,
+     "annules": 2,
      "attente": 6,
-     "mise": 500.0,
-     "mise_reglee": 150.0,
+     "mise": 600.0,
+     "mise_reglee": 250.0,
      "net": 2.0,
-     "roi": 1.33
+     "roi": 0.8
     },
     "mois": {
-     "paris": 24,
+     "paris": 26,
      "gagnes": 3,
      "perdus": 3,
-     "annules": 12,
+     "annules": 14,
      "attente": 6,
-     "mise": 1400.0,
-     "mise_reglee": 1050.0,
+     "mise": 1500.0,
+     "mise_reglee": 1150.0,
      "net": -81.0,
-     "roi": -7.71
+     "roi": -7.04
     },
     "annee": {
-     "paris": 24,
+     "paris": 26,
      "gagnes": 3,
      "perdus": 3,
-     "annules": 12,
+     "annules": 14,
      "attente": 6,
-     "mise": 1400.0,
-     "mise_reglee": 1050.0,
+     "mise": 1500.0,
+     "mise_reglee": 1150.0,
      "net": -81.0,
-     "roi": -7.71
+     "roi": -7.04
     },
     "total": {
-     "paris": 24,
+     "paris": 26,
      "gagnes": 3,
      "perdus": 3,
-     "annules": 12,
+     "annules": 14,
      "attente": 6,
-     "mise": 1400.0,
-     "mise_reglee": 1050.0,
+     "mise": 1500.0,
+     "mise_reglee": 1150.0,
      "net": -81.0,
-     "roi": -7.71
+     "roi": -7.04
     }
    },
    "detail": {
     "resume": {
-     "nb": 24,
+     "nb": 26,
      "gagnes": 3,
      "perdus": 3,
-     "annules": 12,
+     "annules": 14,
      "attente": 6,
-     "mise": 1400.0,
-     "mise_reglee": 1050.0,
+     "mise": 1500.0,
+     "mise_reglee": 1150.0,
      "net": -81.0,
-     "roi": -7.71,
+     "roi": -7.04,
      "winrate": 50
     },
     "serie": {
@@ -8281,8 +8471,8 @@
      "n": 1
     },
     "serie_jours": {
-     "type": "positif",
-     "n": 2
+     "type": "nul",
+     "n": 1
     },
     "courbe": [
      {
@@ -8326,6 +8516,10 @@
       "v": -31.0
      },
      {
+      "t": "2026-11-24",
+      "v": -31.0
+     },
+     {
       "t": "2026-11-26",
       "v": -81.0
      }
@@ -8334,6 +8528,14 @@
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-11-28",
+      "nb": 2,
+      "mise": 100.0,
+      "net": 0.0,
+      "regles": 0,
+      "attente": 2
+     },
      {
       "jour": "2026-11-27",
       "nb": 1,
@@ -8363,8 +8565,8 @@
       "nb": 2,
       "mise": 100.0,
       "net": 0.0,
-      "regles": 0,
-      "attente": 2
+      "regles": 2,
+      "attente": 0
      },
      {
       "jour": "2026-11-23",
@@ -8450,15 +8652,15 @@
     "par_sport": [
      {
       "sport": "Volley",
-      "nb": 22,
+      "nb": 24,
       "gagnes": 2,
       "perdus": 2,
-      "annules": 12,
+      "annules": 14,
       "attente": 6,
-      "mise": 1300.0,
-      "mise_reglee": 950.0,
+      "mise": 1400.0,
+      "mise_reglee": 1050.0,
       "net": -73.0,
-      "roi": -7.68,
+      "roi": -6.95,
       "winrate": 50
      },
      {
@@ -8476,6 +8678,32 @@
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "Volley",
+      "competition": "A1",
+      "match": "AO Foinikas Syroy - Op Rethymnou",
+      "pari": "Score exact 3-0",
+      "cote": 1.86,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "Volley",
+      "competition": "Efeler Ligi",
+      "match": "Galatasaray - Gaziantep Genclik Spor",
+      "pari": "Score exact 3-0",
+      "cote": 2.1,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
      {
       "date": "2026-11-27",
       "sport": "Volley",
@@ -8549,10 +8777,10 @@
       "pari": "Score exact 0-3",
       "cote": 1.96,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 50.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-24",
@@ -8562,10 +8790,10 @@
       "pari": "Score exact 0-3",
       "cote": 1.52,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 50.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-23",
@@ -8797,7 +9025,7 @@
    "desc": "Toutes les courses PMU du jour, 500 € fictifs par jour · hors compétition",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "27/11/2026 23:40",
+   "dernier_passage": "28/11/2026 23:40",
    "hors_competition": true,
    "ok": true,
    "stats": {
@@ -8813,70 +9041,70 @@
      "roi": null
     },
     "semaine": {
-     "paris": 251,
-     "gagnes": 121,
-     "perdus": 121,
-     "annules": 9,
+     "paris": 321,
+     "gagnes": 151,
+     "perdus": 158,
+     "annules": 12,
      "attente": 0,
-     "mise": 2640.0,
-     "mise_reglee": 2640.0,
-     "net": -334.65,
-     "roi": -12.68
+     "mise": 3210.0,
+     "mise_reglee": 3210.0,
+     "net": -262.25,
+     "roi": -8.17
     },
     "mois": {
-     "paris": 769,
-     "gagnes": 352,
-     "perdus": 390,
-     "annules": 27,
+     "paris": 839,
+     "gagnes": 382,
+     "perdus": 427,
+     "annules": 30,
      "attente": 0,
-     "mise": 6640.0,
-     "mise_reglee": 6640.0,
-     "net": -778.25,
-     "roi": -11.72
+     "mise": 7210.0,
+     "mise_reglee": 7210.0,
+     "net": -705.85,
+     "roi": -9.79
     },
     "annee": {
-     "paris": 769,
-     "gagnes": 352,
-     "perdus": 390,
-     "annules": 27,
+     "paris": 839,
+     "gagnes": 382,
+     "perdus": 427,
+     "annules": 30,
      "attente": 0,
-     "mise": 6640.0,
-     "mise_reglee": 6640.0,
-     "net": -778.25,
-     "roi": -11.72
+     "mise": 7210.0,
+     "mise_reglee": 7210.0,
+     "net": -705.85,
+     "roi": -9.79
     },
     "total": {
-     "paris": 769,
-     "gagnes": 352,
-     "perdus": 390,
-     "annules": 27,
+     "paris": 839,
+     "gagnes": 382,
+     "perdus": 427,
+     "annules": 30,
      "attente": 0,
-     "mise": 6640.0,
-     "mise_reglee": 6640.0,
-     "net": -778.25,
-     "roi": -11.72
+     "mise": 7210.0,
+     "mise_reglee": 7210.0,
+     "net": -705.85,
+     "roi": -9.79
     }
    },
    "detail": {
     "resume": {
-     "nb": 769,
-     "gagnes": 352,
-     "perdus": 390,
-     "annules": 27,
+     "nb": 839,
+     "gagnes": 382,
+     "perdus": 427,
+     "annules": 30,
      "attente": 0,
-     "mise": 6640.0,
-     "mise_reglee": 6640.0,
-     "net": -778.25,
-     "roi": -11.72,
+     "mise": 7210.0,
+     "mise_reglee": 7210.0,
+     "net": -705.85,
+     "roi": -9.79,
      "winrate": 47
     },
     "serie": {
-     "type": "Gagné",
-     "n": 1
+     "type": "Perdu",
+     "n": 2
     },
     "serie_jours": {
-     "type": "négatif",
-     "n": 7
+     "type": "positif",
+     "n": 1
     },
     "courbe": [
      {
@@ -8930,12 +9158,24 @@
      {
       "t": "2026-11-27",
       "v": -778.25
+     },
+     {
+      "t": "2026-11-28",
+      "v": -705.85
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-11-28",
+      "nb": 70,
+      "mise": 570.0,
+      "net": 72.4,
+      "regles": 70,
+      "attente": 0
+     },
      {
       "jour": "2026-11-27",
       "nb": 47,
@@ -9044,19 +9284,929 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 769,
-      "gagnes": 352,
-      "perdus": 390,
-      "annules": 27,
+      "nb": 839,
+      "gagnes": 382,
+      "perdus": 427,
+      "annules": 30,
       "attente": 0,
-      "mise": 6640.0,
-      "mise_reglee": 6640.0,
-      "net": -778.25,
-      "roi": -11.72,
+      "mise": 7210.0,
+      "mise_reglee": 7210.0,
+      "net": -705.85,
+      "roi": -9.79,
       "winrate": 47
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C11 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1700 (9 partants)",
+      "pari": "Simple placé n°5 NEW LIFE",
+      "cote": 9.7,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 7-8-6-4-3 · n5 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C10 CHILE",
+      "match": "PATRON LITO H. (15 partants)",
+      "pari": "Simple placé n°7 LUCKY BET",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 14-3-11-4-5-10-12-7-6-1-9-2-8-13-15 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C10 GULFSTREAM PARK",
+      "match": "AVENTURA S. (8 partants)",
+      "pari": "Simple placé n°1 STICK TALK",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-3-7-1-6-8-5-4 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C9 CHILE",
+      "match": "PONTIUS PILATE H. (15 partants)",
+      "pari": "Simple placé n°12 GUERRERO REAL",
+      "cote": 1.7,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 1-8-9-3-15-10-13-5-4-14-11-7-6 · n12 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C9 GULFSTREAM PARK",
+      "match": "ALLOWANCE OPTIONAL CLAIMING 1600 (11 partants)",
+      "pari": "Simple placé n°7 LA CANTERA",
+      "cote": 1.8,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 6.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 4-1-7-2-11-10-9-3 · n7 place, rapport officiel PMU 1.80"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C8 CHILE",
+      "match": "POLLITO POLOLO H. (13 partants)",
+      "pari": "Simple placé n°1 GRAN MIRON",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-13-11-6-12-4-1-9-3-10-8-5 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C8 GULFSTREAM PARK",
+      "match": "HALLANDALE BEACH S. (8 partants)",
+      "pari": "Simple placé n°8 CLASSIC GENES",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-4-1-8-7-6 · n8 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C7 CHILE",
+      "match": "HARAS DE CHILE MARCEL ZAROUR ATANACIO S. ( GRADE II ) (8 partants)",
+      "pari": "Simple placé n°5 GRAN LLEGADA",
+      "cote": 1.8,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 6.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 6-1-5-8-7-4-3-2 · n5 place, rapport officiel PMU 1.80"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C6 CHILE",
+      "match": "PELAJE H. (15 partants)",
+      "pari": "Simple placé n°14 VALERIA FRANCISCA",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-9-4-15-8-14-6-13-1-11-12-10-7-5 · n14 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C7 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1200 (8 partants)",
+      "pari": "Simple placé n°2 SKY OVER KINGSTON",
+      "cote": 2.2,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-8-1-7-2-5 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C5 CHILE",
+      "match": "PORTAVOZ H. (12 partants)",
+      "pari": "Simple placé n°2 MACALLAN",
+      "cote": 2.6,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 12.8,
+      "retour": 20.8,
+      "resultat": "Arrivée 1-2-9-5-7-3-10-11-6-12-8-4 · n2 place, rapport officiel PMU 2.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C6 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1200 (6 partants)",
+      "pari": "Simple placé n°1 GRIM REAPER",
+      "cote": 1.05,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.4,
+      "retour": 8.4,
+      "resultat": "Arrivée 5-1-4-3 · n1 place, rapport officiel PMU 1.05"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C4 CHILE",
+      "match": "JUAN DIUANA ZAMAR S. (9 partants)",
+      "pari": "Simple placé n°7 GRANDE TATA",
+      "cote": 1.6,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 4.8,
+      "retour": 12.8,
+      "resultat": "Arrivée 7-5-2-4-9-3-1 · n7 place, rapport officiel PMU 1.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C5 GULFSTREAM PARK",
+      "match": "MAIDEN CLAIMING 1600 (9 partants)",
+      "pari": "Simple placé n°3 OF ALL THINGS",
+      "cote": 1.5,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 4.0,
+      "retour": 12.0,
+      "resultat": "Arrivée 4-3-1-5-2-8-6 · n3 place, rapport officiel PMU 1.50"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C4 GULFSTREAM PARK",
+      "match": "CLAIMING 1100 (8 partants)",
+      "pari": "Simple placé n°4 VALIANT GIRL",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-6-5-1-2-3-8-4 · n4 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C3 CHILE",
+      "match": "POLACO H. (15 partants)",
+      "pari": "Simple placé n°1 SOUND DUBAI",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-5-7-1-13-4-14-15-9-12-11-2-3-6-10 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C8 DEAUVILLE",
+      "match": "PRIX DE BAGNOLES DE L'ORNE (6 partants)",
+      "pari": "Simple placé n°1 LUCHO",
+      "cote": 2.5,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-3-2-5-1-6 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C3 GULFSTREAM PARK",
+      "match": "MAIDEN CLAIMING 1100 (8 partants)",
+      "pari": "Simple placé n°1 BAYERN IT",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-7-8-5-4-2-3-1 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C2 CHILE",
+      "match": "PELANDRUN H. (10 partants)",
+      "pari": "Simple placé n°5 TETRA GOLEADOR Z",
+      "cote": 1.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 3.2,
+      "retour": 11.2,
+      "resultat": "Arrivée 5-9-8-4-6-2-1-10-3-7 · n5 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C7 DEAUVILLE",
+      "match": "PRIX GREY DAWN (7 partants)",
+      "pari": "Simple placé n°7 COMEDY CEN",
+      "cote": 11.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-3-4-6-7-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C2 GULFSTREAM PARK",
+      "match": "CLAIMING 1600 (8 partants)",
+      "pari": "Simple placé n°1 SOMERSET MIA",
+      "cote": 1.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 3.2,
+      "retour": 11.2,
+      "resultat": "Arrivée 4-1-5-8-3-2-7-6 · n1 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C1 CHILE",
+      "match": "PETISERO H. (15 partants)",
+      "pari": "Simple placé n°14 LA RUMBERA",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 10-6-2-13-14-15-4-7-3-9-8-12-11-5-1 · n14 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C6 DEAUVILLE",
+      "match": "PRIX DE LA FORET D'ANDAIGNE (9 partants)",
+      "pari": "Simple placé n°2 HISTORI CHOPE",
+      "cote": 3.1,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-5-4-2-8-1-3-9-6 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C1 GULFSTREAM PARK",
+      "match": "MAIDEN SPECIAL WEIGHT 1600 (9 partants)",
+      "pari": "Simple placé n°2 EIGHT ROSE'S",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-3-6-4-5-9-7-2 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C9 VINCENNES",
+      "match": "PRIX DANIEL MIETTE (13 partants)",
+      "pari": "Simple placé n°6 JIPET DE CREPIN",
+      "cote": 8.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 12-13-4-6-7-11-5-2-10-8-9-1-3 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C9 LE CROISE LAROCHE",
+      "match": "PRIX EURO RINGEAT (15 partants)",
+      "pari": "Simple placé n°14 JOKAI DES ROIS",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-6-2-3-1-12-7-10-13-4-8-15 · n14 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C5 DEAUVILLE",
+      "match": "PRIX DU PONT DE NORMANDIE (15 partants)",
+      "pari": "Simple placé n°4 IL MAGISTERO",
+      "cote": 15.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-14-2-6-15-1-4-12-11-13-8-10-9-3-16 · n4 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C8 VINCENNES",
+      "match": "PRIX JOSEPH LAFOSSE (8 partants)",
+      "pari": "Simple placé n°7 LIBERTE DU GOUTIER",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 8-7-5-3-1-2 · n7 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C8 LE CROISE LAROCHE",
+      "match": "PRIX CYRIL VINSARD (15 partants)",
+      "pari": "Simple placé n°5 KADOLINE WEST",
+      "cote": 2.8,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 14.4,
+      "retour": 22.4,
+      "resultat": "Arrivée 6-5-8-10-2 · n5 place, rapport officiel PMU 2.80"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C4 DEAUVILLE",
+      "match": "PRIX DU PONT SUR LE GRAND CANAL DU HAVRE (16 partants)",
+      "pari": "Simple placé n°4 ZENATA",
+      "cote": 55.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 11-6-12-1-10-16-13-5-4-3-9-2-14-15-7-8 · n4 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C7 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.C) (12 partants)",
+      "pari": "Simple placé n°5 MALINKA DELAROMANE",
+      "cote": 12.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-1-9-6-11-4-3-10-12-2 · n5 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C7 VINCENNES",
+      "match": "PRIX DE CHENONCEAUX (9 partants)",
+      "pari": "Simple placé n°9 PHANTOM EXPRESS",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 7-8-9-3-1-6-4-2-5 · n9 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C3 DEAUVILLE",
+      "match": "PRIX DU PONT DE TANCARVILLE (16 partants)",
+      "pari": "Simple placé n°1 INVENTER",
+      "cote": 3.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 18.4,
+      "retour": 26.4,
+      "resultat": "Arrivée 9-1-4-14-12-6-2-16-8-7-15-13-3-10-11-5 · n1 place, rapport officiel PMU 3.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C7 NEWBURY",
+      "match": "HANDICAP CHASE (CLASS 3) (13 partants)",
+      "pari": "Simple placé n°7 PLEASINGTON",
+      "cote": 4.7,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 29.6,
+      "retour": 37.6,
+      "resultat": "Arrivée 7-11-6-8-2-1-13 · n7 place, rapport officiel PMU 4.70"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C6 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.B) (12 partants)",
+      "pari": "Simple placé n°9 MARVA KILY",
+      "cote": 2.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 11.2,
+      "retour": 19.2,
+      "resultat": "Arrivée 9-4-5-3-2-10-6-11-1 · n9 place, rapport officiel PMU 2.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C6 VINCENNES",
+      "match": "PRIX PHILIPPE DU ROZIER (8 partants)",
+      "pari": "Simple placé n°7 MUNHOA VEDAQUAISE",
+      "cote": 3.6,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-5-8-6-4-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C2 DEAUVILLE",
+      "match": "PRIX THE WONDER (9 partants)",
+      "pari": "Simple placé n°3 SHUWAIB",
+      "cote": 1.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 3.2,
+      "retour": 11.2,
+      "resultat": "Arrivée 3-6-5-2-8-1-9-4-7 · n3 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C6 NEWBURY",
+      "match": "CORAL GOLD CUP HANDICAP CHASE (CLASS 1) (PREMIER HANDICAP) (17 partants)",
+      "pari": "Simple placé n°13 BOOSTER BOB",
+      "cote": 4.8,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 30.4,
+      "retour": 38.4,
+      "resultat": "Arrivée 2-1-13-9-14-5-6-15 · n13 place, rapport officiel PMU 4.80"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C5 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.A) (12 partants)",
+      "pari": "Simple placé n°10 MAJESTE DESBOIS",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 10-9-8-11-3-2-4-1 · n10 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C5 VINCENNES",
+      "match": "PRIX DRACO (13 partants)",
+      "pari": "Simple placé n°10 LOUISA D'ATOUT",
+      "cote": 8.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-1-4-7-8-9-12-5-3 · n10 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C1 DEAUVILLE",
+      "match": "PRIX DU PONT DE BROTONNE (16 partants)",
+      "pari": "Simple placé n°2 RITMICA",
+      "cote": 14.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 12-3-7-15-1-6-2-13-14-16-4-11-10-8-9-5 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C4 LE CROISE LAROCHE",
+      "match": "PRIX POROTO (16 partants)",
+      "pari": "Simple placé n°1 JOSY EXPRESS",
+      "cote": 2.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-16-14-8-15-13-11-7-4-6-2-10 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C5 NEWBURY",
+      "match": "HANDICAP HURDLE (CLASS 1) (REGISTERED AS THE GERRY FEILDEN) (9 partants)",
+      "pari": "Simple placé n°5 LA CONQUIERE",
+      "cote": 3.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 16.8,
+      "retour": 24.8,
+      "resultat": "Arrivée 4-2-5-9-8-3 · n5 place, rapport officiel PMU 3.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C4 VINCENNES",
+      "match": "PRIX D'ORAISON (16 partants)",
+      "pari": "Simple placé n°7 MOJI DE VANDEL",
+      "cote": 1.7,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 5.6,
+      "retour": 13.6,
+      "resultat": "Arrivée 7-10-5-12-4-1-3-13-14-8-2-9-16 · n7 place, rapport officiel PMU 1.70"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C3 LE CROISE LAROCHE",
+      "match": "PRIX SIRE D'HAM (16 partants)",
+      "pari": "Simple placé n°1 LORD DU TRIEUX",
+      "cote": 1.6,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 4.8,
+      "retour": 12.8,
+      "resultat": "Arrivée 1-13-5-3-2-14-10-16-15-7-4-12-11-8 · n1 place, rapport officiel PMU 1.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C8 PAU",
+      "match": "PRIX DE BARZUN (14 partants)",
+      "pari": "Simple placé n°7 SPRING EVE",
+      "cote": 2.9,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-4-6-3-8-11-7-13-5-2-10-1-14-12 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C4 NEWBURY",
+      "match": "HANDICAP HURDLE (CLASS 2) (18 partants)",
+      "pari": "Simple placé n°6 FINGLE BRIDGE",
+      "cote": 3.8,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 22.4,
+      "retour": 30.4,
+      "resultat": "Arrivée 6-8-11-14-16-2-17-18-10-13-3-15-9-4 · n6 place, rapport officiel PMU 3.80"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C3 VINCENNES",
+      "match": "PRIX DE PONTCHATEAU (15 partants)",
+      "pari": "Simple placé n°3 NEWTON DE LOIRON",
+      "cote": 7.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 13-9-10-11-2-8-15-7-14-6-3 · n3 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C2 LE CROISE LAROCHE",
+      "match": "PRIX KAPULCO (GR.B) (12 partants)",
+      "pari": "Simple placé n°7 NEVADA DU DOME",
+      "cote": 4.6,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-12-4-7-9-1-5-3 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C8 LYON-PARILLY",
+      "match": "PRIX GERARD SAMOUN (6 partants)",
+      "pari": "Simple placé n°3 HAREMOTION",
+      "cote": 5.9,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-6-3-2-5-1 · n3 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C7 PAU",
+      "match": "PRIX DE LIMENDOUS (14 partants)",
+      "pari": "Simple placé n°7 TRADE HONOR",
+      "cote": 17.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-5-1-13-14-9-2-10-12-11-8-3-7-6 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C3 NEWBURY",
+      "match": "HANDICAP CHASE (CLASS 2) (18 partants)",
+      "pari": "Simple placé n°9 BARLOVENTO",
+      "cote": 3.0,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 12-3-18-2-14-7-16-10-5-11-13-15-8 · n9 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C1 LE CROISE LAROCHE",
+      "match": "PRIX KAPULCO (GR.A) (12 partants)",
+      "pari": "Simple placé n°10 NEMADA MONTVASON",
+      "cote": 1.6,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 4.8,
+      "retour": 12.8,
+      "resultat": "Arrivée 10-6-12-11-8-1-5-4 · n10 place, rapport officiel PMU 1.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C2 VINCENNES",
+      "match": "PRIX TIMOKO (9 partants)",
+      "pari": "Simple placé n°9 OSSAU DU PRE",
+      "cote": 1.2,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 1.6,
+      "retour": 9.6,
+      "resultat": "Arrivée 9-7-6-2-3-8-1-4 · n9 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C7 LYON-PARILLY",
+      "match": "PRIX DES TURFISTES (9 partants)",
+      "pari": "Simple placé n°3 TASTEFUL",
+      "cote": 7.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-7-8-5-9-2-1-3 · n3 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C6 PAU",
+      "match": "PRIX DE BIZANOS (14 partants)",
+      "pari": "Simple placé n°5 SWEET NEBULA",
+      "cote": 7.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 48.8,
+      "retour": 56.8,
+      "resultat": "Arrivée 3-12-5-7-9-6-8-2-13-4-10-11-1-14 · n5 place, rapport officiel PMU 7.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C2 NEWBURY",
+      "match": "MARES' NOVICES' HURDLE (CLASS 1) (LISTED RACE) (12 partants)",
+      "pari": "Simple placé n°6 MARVELOUS DRAGONES",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-2-1-10-12-5-7-4-6 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C1 VINCENNES",
+      "match": "PRIX VOURASIE (9 partants)",
+      "pari": "Simple placé n°5 ORIGINE CASTELLE",
+      "cote": 1.7,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 5.6,
+      "retour": 13.6,
+      "resultat": "Arrivée 9-5-6-7 · n5 place, rapport officiel PMU 1.70"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C6 LYON-PARILLY",
+      "match": "PRIX ROBERT ESPOSITO (PRIX DE PARISLONGCHAMP) (7 partants)",
+      "pari": "Simple placé n°2 DALEN",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-1-2-5-3-4-7 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C5 PAU",
+      "match": "PRIX DE MONT-DE-MARSAN (9 partants)",
+      "pari": "Simple placé n°1 AU DELA DES MERS",
+      "cote": 2.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 11.2,
+      "retour": 19.2,
+      "resultat": "Arrivée 1-5-7-8-3-2-4-6-9 · n1 place, rapport officiel PMU 2.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C1 NEWBURY",
+      "match": "NOVICES' HURDLE (CLASS 3) (13 partants)",
+      "pari": "Simple placé n°11 ASAMAHLEROFFACT",
+      "cote": null,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-8-9-4-11-7 · n11 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C5 LYON-PARILLY",
+      "match": "PRIX DENIS BENSUSSAN (13 partants)",
+      "pari": "Simple placé n°3 AMEDRAS",
+      "cote": 10.6,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 86.4,
+      "retour": 95.4,
+      "resultat": "Arrivée 3-7-9-1-8-6-12-10-13-5-11-2-4 · n3 place, rapport officiel PMU 10.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C4 PAU",
+      "match": "PRIX ALFRED SAINT-PALAIS (15 partants)",
+      "pari": "Simple placé n°12 ZAGALA",
+      "cote": 1.6,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 5.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 12-14-4-13-5-10-6-2-3-11-1-9-8-7 · n12 place, rapport officiel PMU 1.60"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C4 LYON-PARILLY",
+      "match": "PRIX DE L'ASSOCIATION DES ELEVEURS DU SUD-EST (13 partants)",
+      "pari": "Simple placé n°10 SUN SONG",
+      "cote": 4.8,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-6-13-11-8-12-4-7-1-2-9-5-10 · n10 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C3 PAU",
+      "match": "PRIX DE LACOMMANDE (10 partants)",
+      "pari": "Simple placé n°7 ULYMINE",
+      "cote": 1.5,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 4.5,
+      "retour": 13.5,
+      "resultat": "Arrivée 5-7-4-9-3-1-6-10-8-2 · n7 place, rapport officiel PMU 1.50"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C3 LYON-PARILLY",
+      "match": "PRIX FLORENCE FORNERON (8 partants)",
+      "pari": "Simple placé n°8 ESPRIT",
+      "cote": 3.0,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-6-3-8-1-4-7-5 · n8 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C2 PAU",
+      "match": "PRIX DE GABASTON (9 partants)",
+      "pari": "Simple placé n°6 ZUMBA LOLA",
+      "cote": 2.9,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-3-9-1-6-4-5-8-7 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C2 LYON-PARILLY",
+      "match": "PRIX MARINA JACQUIN (7 partants)",
+      "pari": "Simple placé n°7 ALTOSTRATUS",
+      "cote": 1.9,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-5-6-2-3-7-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C1 PAU",
+      "match": "PRIX D'ORTHEZ (10 partants)",
+      "pari": "Simple placé n°10 WITTY CEN",
+      "cote": 5.3,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-2-9-5-6-1-7-8-4-10 · n10 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C1 LYON-PARILLY",
+      "match": "PRIX JULES MORGAN (9 partants)",
+      "pari": "Simple placé n°1 LAZZAR",
+      "cote": 1.1,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 0.9,
+      "retour": 9.9,
+      "resultat": "Arrivée 4-7-1-2-5-6-9-8-3 · n1 place, rapport officiel PMU 1.10"
+     },
      {
       "date": "2026-11-27",
       "sport": "PMU",
@@ -19063,7 +20213,7 @@
    "desc": "Toutes les courses PMU du jour, 500 € fictifs par jour · hors compétition",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "27/11/2026 23:35",
+   "dernier_passage": "28/11/2026 23:35",
    "hors_competition": true,
    "ok": true,
    "stats": {
@@ -19079,61 +20229,61 @@
      "roi": null
     },
     "semaine": {
-     "paris": 251,
-     "gagnes": 118,
-     "perdus": 125,
-     "annules": 8,
+     "paris": 321,
+     "gagnes": 148,
+     "perdus": 162,
+     "annules": 11,
      "attente": 0,
-     "mise": 2191.0,
-     "mise_reglee": 2191.0,
-     "net": -279.55,
-     "roi": -12.76
+     "mise": 2761.0,
+     "mise_reglee": 2761.0,
+     "net": -445.45,
+     "roi": -16.13
     },
     "mois": {
-     "paris": 803,
-     "gagnes": 351,
-     "perdus": 425,
-     "annules": 27,
+     "paris": 873,
+     "gagnes": 381,
+     "perdus": 462,
+     "annules": 30,
      "attente": 0,
-     "mise": 5844.0,
-     "mise_reglee": 5844.0,
-     "net": -1142.9,
-     "roi": -19.56
+     "mise": 6414.0,
+     "mise_reglee": 6414.0,
+     "net": -1308.8,
+     "roi": -20.41
     },
     "annee": {
-     "paris": 803,
-     "gagnes": 351,
-     "perdus": 425,
-     "annules": 27,
+     "paris": 873,
+     "gagnes": 381,
+     "perdus": 462,
+     "annules": 30,
      "attente": 0,
-     "mise": 5844.0,
-     "mise_reglee": 5844.0,
-     "net": -1142.9,
-     "roi": -19.56
+     "mise": 6414.0,
+     "mise_reglee": 6414.0,
+     "net": -1308.8,
+     "roi": -20.41
     },
     "total": {
-     "paris": 803,
-     "gagnes": 351,
-     "perdus": 425,
-     "annules": 27,
+     "paris": 873,
+     "gagnes": 381,
+     "perdus": 462,
+     "annules": 30,
      "attente": 0,
-     "mise": 5844.0,
-     "mise_reglee": 5844.0,
-     "net": -1142.9,
-     "roi": -19.56
+     "mise": 6414.0,
+     "mise_reglee": 6414.0,
+     "net": -1308.8,
+     "roi": -20.41
     }
    },
    "detail": {
     "resume": {
-     "nb": 803,
-     "gagnes": 351,
-     "perdus": 425,
-     "annules": 27,
+     "nb": 873,
+     "gagnes": 381,
+     "perdus": 462,
+     "annules": 30,
      "attente": 0,
-     "mise": 5844.0,
-     "mise_reglee": 5844.0,
-     "net": -1142.9,
-     "roi": -19.56,
+     "mise": 6414.0,
+     "mise_reglee": 6414.0,
+     "net": -1308.8,
+     "roi": -20.41,
      "winrate": 45
     },
     "serie": {
@@ -19142,7 +20292,7 @@
     },
     "serie_jours": {
      "type": "négatif",
-     "n": 2
+     "n": 3
     },
     "courbe": [
      {
@@ -19200,12 +20350,24 @@
      {
       "t": "2026-11-27",
       "v": -1142.9
+     },
+     {
+      "t": "2026-11-28",
+      "v": -1308.8
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-11-28",
+      "nb": 70,
+      "mise": 570.0,
+      "net": -165.9,
+      "regles": 70,
+      "attente": 0
+     },
      {
       "jour": "2026-11-27",
       "nb": 47,
@@ -19322,19 +20484,929 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 803,
-      "gagnes": 351,
-      "perdus": 425,
-      "annules": 27,
+      "nb": 873,
+      "gagnes": 381,
+      "perdus": 462,
+      "annules": 30,
       "attente": 0,
-      "mise": 5844.0,
-      "mise_reglee": 5844.0,
-      "net": -1142.9,
-      "roi": -19.56,
+      "mise": 6414.0,
+      "mise_reglee": 6414.0,
+      "net": -1308.8,
+      "roi": -20.41,
       "winrate": 45
      }
     ],
     "paris": [
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C11 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1700 (9 partants)",
+      "pari": "Simple placé n°6 LONDON",
+      "cote": 1.05,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.4,
+      "retour": 8.4,
+      "resultat": "Arrivée 7-8-6-4-3 · n6 place, rapport officiel PMU 1.05"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C10 CHILE",
+      "match": "PATRON LITO H. (15 partants)",
+      "pari": "Simple placé n°7 LUCKY BET",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 14-3-11-4-5-10-12-7-6-1-9-2-8-13-15 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C10 GULFSTREAM PARK",
+      "match": "AVENTURA S. (8 partants)",
+      "pari": "Simple placé n°3 CONVICTION",
+      "cote": 1.05,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.4,
+      "retour": 8.4,
+      "resultat": "Arrivée 2-3-7-1-6-8-5-4 · n3 place, rapport officiel PMU 1.05"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C9 CHILE",
+      "match": "PONTIUS PILATE H. (15 partants)",
+      "pari": "Simple placé n°13 VALCABADO",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 1-8-9-3-15-10-13-5-4-14-11-7-6 · n13 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C9 GULFSTREAM PARK",
+      "match": "ALLOWANCE OPTIONAL CLAIMING 1600 (11 partants)",
+      "pari": "Simple placé n°5 STRIKING FINALE",
+      "cote": 2.6,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 4-1-7-2-11-10-9-3 · n5 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C8 CHILE",
+      "match": "POLLITO POLOLO H. (13 partants)",
+      "pari": "Simple placé n°7 HYPER ALPHA",
+      "cote": 2.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 8.8,
+      "retour": 16.8,
+      "resultat": "Arrivée 7-13-11-6-12-4-1-9-3-10-8-5 · n7 place, rapport officiel PMU 2.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C8 GULFSTREAM PARK",
+      "match": "HALLANDALE BEACH S. (8 partants)",
+      "pari": "Simple placé n°1 R ISLAND JEWEL",
+      "cote": 1.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.8,
+      "retour": 8.8,
+      "resultat": "Arrivée 3-4-1-8-7-6 · n1 place, rapport officiel PMU 1.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C7 CHILE",
+      "match": "HARAS DE CHILE MARCEL ZAROUR ATANACIO S. ( GRADE II ) (8 partants)",
+      "pari": "Simple placé n°6 BAHIA PERDIDA",
+      "cote": 1.2,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 1.6,
+      "retour": 9.6,
+      "resultat": "Arrivée 6-1-5-8-7-4-3-2 · n6 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C6 CHILE",
+      "match": "PELAJE H. (15 partants)",
+      "pari": "Simple placé n°3 INDIAN SPICE",
+      "cote": 1.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.8,
+      "retour": 8.8,
+      "resultat": "Arrivée 3-9-4-15-8-14-6-13-1-11-12-10-7-5 · n3 place, rapport officiel PMU 1.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C7 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1200 (8 partants)",
+      "pari": "Simple placé n°7 ROXY",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-8-1-7-2-5 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C5 CHILE",
+      "match": "PORTAVOZ H. (12 partants)",
+      "pari": "Simple placé n°3 NOLAN",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 1-2-9-5-7-3-10-11-6-12-8-4 · n3 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C6 GULFSTREAM PARK",
+      "match": "STARTER OPTIONAL CLAIMING 1200 (6 partants)",
+      "pari": "Simple placé n°5 MISH",
+      "cote": 1.05,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.4,
+      "retour": 8.4,
+      "resultat": "Arrivée 5-1-4-3 · n5 place, rapport officiel PMU 1.05"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C4 CHILE",
+      "match": "JUAN DIUANA ZAMAR S. (9 partants)",
+      "pari": "Simple placé n°8 BRUNO SONIC",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 7-5-2-4-9-3-1 · n8 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C5 GULFSTREAM PARK",
+      "match": "MAIDEN CLAIMING 1600 (9 partants)",
+      "pari": "Simple placé n°9 ADSILA",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 8.0,
+      "resultat": "Arrivée 4-3-1-5-2-8-6 · n9 non-partant"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C4 GULFSTREAM PARK",
+      "match": "CLAIMING 1100 (8 partants)",
+      "pari": "Simple placé n°5 ROLE PLAY",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 7-6-5-1-2-3-8-4 · n5 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C3 CHILE",
+      "match": "POLACO H. (15 partants)",
+      "pari": "Simple placé n°8 INDIAN DANCER",
+      "cote": 2.0,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 8.0,
+      "retour": 16.0,
+      "resultat": "Arrivée 8-5-7-1-13-4-14-15-9-12-11-2-3-6-10 · n8 place, rapport officiel PMU 2.00"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C8 DEAUVILLE",
+      "match": "PRIX DE BAGNOLES DE L'ORNE (6 partants)",
+      "pari": "Simple placé n°5 SPEEDBOAT",
+      "cote": 7.5,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-3-2-5-1-6 · n5 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C3 GULFSTREAM PARK",
+      "match": "MAIDEN CLAIMING 1100 (8 partants)",
+      "pari": "Simple placé n°7 PARDON MY DOLLY",
+      "cote": 1.05,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.4,
+      "retour": 8.4,
+      "resultat": "Arrivée 6-7-8-5-4-2-3-1 · n7 place, rapport officiel PMU 1.05"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C2 CHILE",
+      "match": "PELANDRUN H. (10 partants)",
+      "pari": "Simple placé n°1 SORRENTO",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 5-9-8-4-6-2-1-10-3-7 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C7 DEAUVILLE",
+      "match": "PRIX GREY DAWN (7 partants)",
+      "pari": "Simple placé n°3 JUST KEN",
+      "cote": 2.7,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 13.6,
+      "retour": 21.6,
+      "resultat": "Arrivée 2-3-4-6-7-1 · n3 place, rapport officiel PMU 2.70"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C2 GULFSTREAM PARK",
+      "match": "CLAIMING 1600 (8 partants)",
+      "pari": "Simple placé n°1 SOMERSET MIA",
+      "cote": 1.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 3.2,
+      "retour": 11.2,
+      "resultat": "Arrivée 4-1-5-8-3-2-7-6 · n1 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R5C1 CHILE",
+      "match": "PETISERO H. (15 partants)",
+      "pari": "Simple placé n°12 BELLO BIJOU",
+      "cote": 1.1,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 10-6-2-13-14-15-4-7-3-9-8-12-11-5-1 · n12 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C6 DEAUVILLE",
+      "match": "PRIX DE LA FORET D'ANDAIGNE (9 partants)",
+      "pari": "Simple placé n°8 VALLARIA",
+      "cote": 4.7,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-5-4-2-8-1-3-9-6 · n8 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R8C1 GULFSTREAM PARK",
+      "match": "MAIDEN SPECIAL WEIGHT 1600 (9 partants)",
+      "pari": "Simple placé n°3 SUCKER FOR LOOKS",
+      "cote": 1.2,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 1.6,
+      "retour": 9.6,
+      "resultat": "Arrivée 8-3-6-4-5-9-7-2 · n3 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C9 VINCENNES",
+      "match": "PRIX DANIEL MIETTE (13 partants)",
+      "pari": "Simple placé n°13 JIZOU D'ETANG",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 12-13-4-6-7-11-5-2-10-8-9-1-3 · n13 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C9 LE CROISE LAROCHE",
+      "match": "PRIX EURO RINGEAT (15 partants)",
+      "pari": "Simple placé n°14 JOKAI DES ROIS",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-6-2-3-1-12-7-10-13-4-8-15 · n14 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C5 DEAUVILLE",
+      "match": "PRIX DU PONT DE NORMANDIE (15 partants)",
+      "pari": "Simple placé n°13 TOCOA",
+      "cote": 5.5,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-14-2-6-15-1-4-12-11-13-8-10-9-3-16 · n13 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C8 VINCENNES",
+      "match": "PRIX JOSEPH LAFOSSE (8 partants)",
+      "pari": "Simple placé n°7 LIBERTE DU GOUTIER",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 8-7-5-3-1-2 · n7 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C8 LE CROISE LAROCHE",
+      "match": "PRIX CYRIL VINSARD (15 partants)",
+      "pari": "Simple placé n°1 KISS ME DU RABUTIN",
+      "cote": 5.6,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-5-8-10-2 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C4 DEAUVILLE",
+      "match": "PRIX DU PONT SUR LE GRAND CANAL DU HAVRE (16 partants)",
+      "pari": "Simple placé n°9 ASPRILA",
+      "cote": 74.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 11-6-12-1-10-16-13-5-4-3-9-2-14-15-7-8 · n9 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C7 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.C) (12 partants)",
+      "pari": "Simple placé n°12 MOON KUKY",
+      "cote": 4.5,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-1-9-6-11-4-3-10-12-2 · n12 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C7 VINCENNES",
+      "match": "PRIX DE CHENONCEAUX (9 partants)",
+      "pari": "Simple placé n°9 PHANTOM EXPRESS",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 7-8-9-3-1-6-4-2-5 · n9 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C3 DEAUVILLE",
+      "match": "PRIX DU PONT DE TANCARVILLE (16 partants)",
+      "pari": "Simple placé n°2 UTXA",
+      "cote": 6.8,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-1-4-14-12-6-2-16-8-7-15-13-3-10-11-5 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C7 NEWBURY",
+      "match": "HANDICAP CHASE (CLASS 3) (13 partants)",
+      "pari": "Simple placé n°13 PURE CARBON",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-11-6-8-2-1-13 · n13 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C6 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.B) (12 partants)",
+      "pari": "Simple placé n°3 MYSTIC PURPLE",
+      "cote": 17.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-4-5-3-2-10-6-11-1 · n3 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C6 VINCENNES",
+      "match": "PRIX PHILIPPE DU ROZIER (8 partants)",
+      "pari": "Simple placé n°7 MUNHOA VEDAQUAISE",
+      "cote": 3.6,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-5-8-6-4-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C2 DEAUVILLE",
+      "match": "PRIX THE WONDER (9 partants)",
+      "pari": "Simple placé n°2 SPIRITUELLE AGUA",
+      "cote": 4.6,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-6-5-2-8-1-9-4-7 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C6 NEWBURY",
+      "match": "CORAL GOLD CUP HANDICAP CHASE (CLASS 1) (PREMIER HANDICAP) (17 partants)",
+      "pari": "Simple placé n°1 REGENT'S STROLL",
+      "cote": 3.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 18.4,
+      "retour": 26.4,
+      "resultat": "Arrivée 2-1-13-9-14-5-6-15 · n1 place, rapport officiel PMU 3.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C5 LE CROISE LAROCHE",
+      "match": "PRIX PAN DE LA VAUDERE (GR.A) (12 partants)",
+      "pari": "Simple placé n°10 MAJESTE DESBOIS",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 10-9-8-11-3-2-4-1 · n10 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C5 VINCENNES",
+      "match": "PRIX DRACO (13 partants)",
+      "pari": "Simple placé n°4 LATIKA BELLA",
+      "cote": 2.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 10.4,
+      "retour": 18.4,
+      "resultat": "Arrivée 2-1-4-7-8-9-12-5-3 · n4 place, rapport officiel PMU 2.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R4C1 DEAUVILLE",
+      "match": "PRIX DU PONT DE BROTONNE (16 partants)",
+      "pari": "Simple placé n°1 MELIORA",
+      "cote": 12.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 12-3-7-15-1-6-2-13-14-16-4-11-10-8-9-5 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C4 LE CROISE LAROCHE",
+      "match": "PRIX POROTO (16 partants)",
+      "pari": "Simple placé n°16 JOY EASTER",
+      "cote": 2.2,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 9.6,
+      "retour": 17.6,
+      "resultat": "Arrivée 3-16-14-8-15-13-11-7-4-6-2-10 · n16 place, rapport officiel PMU 2.20"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C5 NEWBURY",
+      "match": "HANDICAP HURDLE (CLASS 1) (REGISTERED AS THE GERRY FEILDEN) (9 partants)",
+      "pari": "Simple placé n°2 WHITE NOISE",
+      "cote": 3.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 19.2,
+      "retour": 27.2,
+      "resultat": "Arrivée 4-2-5-9-8-3 · n2 place, rapport officiel PMU 3.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C4 VINCENNES",
+      "match": "PRIX D'ORAISON (16 partants)",
+      "pari": "Simple placé n°1 MASTER PIT",
+      "cote": 10.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 7-10-5-12-4-1-3-13-14-8-2-9-16 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C3 LE CROISE LAROCHE",
+      "match": "PRIX SIRE D'HAM (16 partants)",
+      "pari": "Simple placé n°13 LONGING VENESI",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 1-13-5-3-2-14-10-16-15-7-4-12-11-8 · n13 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C8 PAU",
+      "match": "PRIX DE BARZUN (14 partants)",
+      "pari": "Simple placé n°5 KNUCKLE",
+      "cote": 5.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 9-4-6-3-8-11-7-13-5-2-10-1-14-12 · n5 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C4 NEWBURY",
+      "match": "HANDICAP HURDLE (CLASS 2) (18 partants)",
+      "pari": "Simple placé n°12 ONE HORSE TOWN",
+      "cote": null,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-8-11-14-16-2-17-18-10-13-3-15-9-4 · n12 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C3 VINCENNES",
+      "match": "PRIX DE PONTCHATEAU (15 partants)",
+      "pari": "Simple placé n°6 NICKEL GEMA",
+      "cote": 3.8,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 13-9-10-11-2-8-15-7-14-6-3 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C2 LE CROISE LAROCHE",
+      "match": "PRIX KAPULCO (GR.B) (12 partants)",
+      "pari": "Simple placé n°9 NUIT DU DER",
+      "cote": 5.4,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 8-12-4-7-9-1-5-3 · n9 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C8 LYON-PARILLY",
+      "match": "PRIX GERARD SAMOUN (6 partants)",
+      "pari": "Simple placé n°2 L'ABBAYE",
+      "cote": 2.4,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-6-3-2-5-1 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C7 PAU",
+      "match": "PRIX DE LIMENDOUS (14 partants)",
+      "pari": "Simple placé n°6 ELAUNEIL",
+      "cote": 21.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-5-1-13-14-9-2-10-12-11-8-3-7-6 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C3 NEWBURY",
+      "match": "HANDICAP CHASE (CLASS 2) (18 partants)",
+      "pari": "Simple placé n°3 NORN IRON",
+      "cote": 2.4,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 11.2,
+      "retour": 19.2,
+      "resultat": "Arrivée 12-3-18-2-14-7-16-10-5-11-13-15-8 · n3 place, rapport officiel PMU 2.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R6C1 LE CROISE LAROCHE",
+      "match": "PRIX KAPULCO (GR.A) (12 partants)",
+      "pari": "Simple placé n°11 NEPTUNE DE PUCH",
+      "cote": 7.4,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 10-6-12-11-8-1-5-4 · n11 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C2 VINCENNES",
+      "match": "PRIX TIMOKO (9 partants)",
+      "pari": "Simple placé n°9 OSSAU DU PRE",
+      "cote": 1.2,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 1.6,
+      "retour": 9.6,
+      "resultat": "Arrivée 9-7-6-2-3-8-1-4 · n9 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C7 LYON-PARILLY",
+      "match": "PRIX DES TURFISTES (9 partants)",
+      "pari": "Simple placé n°9 VALDERRAMA",
+      "cote": 22.0,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-7-8-5-9-2-1-3 · n9 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C6 PAU",
+      "match": "PRIX DE BIZANOS (14 partants)",
+      "pari": "Simple placé n°2 THECLIMB",
+      "cote": 2.7,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-12-5-7-9-6-8-2-13-4-10-11-1-14 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C2 NEWBURY",
+      "match": "MARES' NOVICES' HURDLE (CLASS 1) (LISTED RACE) (12 partants)",
+      "pari": "Simple placé n°9 ROYAL RESPONSE",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 10.4,
+      "resultat": "Arrivée 9-2-1-10-12-5-7-4-6 · n9 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R1C1 VINCENNES",
+      "match": "PRIX VOURASIE (9 partants)",
+      "pari": "Simple placé n°9 OLDHAM",
+      "cote": 1.1,
+      "mise": 8.0,
+      "statut": "Gagné",
+      "net": 0.8,
+      "retour": 8.8,
+      "resultat": "Arrivée 9-5-6-7 · n9 place, rapport officiel PMU 1.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C6 LYON-PARILLY",
+      "match": "PRIX ROBERT ESPOSITO (PRIX DE PARISLONGCHAMP) (7 partants)",
+      "pari": "Simple placé n°2 DALEN",
+      "cote": 1.3,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-1-2-5-3-4-7 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C5 PAU",
+      "match": "PRIX DE MONT-DE-MARSAN (9 partants)",
+      "pari": "Simple placé n°2 ADICTA",
+      "cote": 5.1,
+      "mise": 8.0,
+      "statut": "Perdu",
+      "net": -8.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 1-5-7-8-3-2-4-6-9 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R7C1 NEWBURY",
+      "match": "NOVICES' HURDLE (CLASS 3) (13 partants)",
+      "pari": "Simple placé n°1 TERRANO",
+      "cote": null,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-8-9-4-11-7 · n1 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C5 LYON-PARILLY",
+      "match": "PRIX DENIS BENSUSSAN (13 partants)",
+      "pari": "Simple placé n°2 NOCE DE RUBIS",
+      "cote": 26.0,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-7-9-1-8-6-12-10-13-5-11-2-4 · n2 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C4 PAU",
+      "match": "PRIX ALFRED SAINT-PALAIS (15 partants)",
+      "pari": "Simple placé n°4 MAGNUS",
+      "cote": 1.3,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 2.7,
+      "retour": 11.7,
+      "resultat": "Arrivée 12-14-4-13-5-10-6-2-3-11-1-9-8-7 · n4 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C4 LYON-PARILLY",
+      "match": "PRIX DE L'ASSOCIATION DES ELEVEURS DU SUD-EST (13 partants)",
+      "pari": "Simple placé n°10 SUN SONG",
+      "cote": 4.8,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-6-13-11-8-12-4-7-1-2-9-5-10 · n10 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C3 PAU",
+      "match": "PRIX DE LACOMMANDE (10 partants)",
+      "pari": "Simple placé n°4 APAX",
+      "cote": 1.4,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 3.6,
+      "retour": 12.6,
+      "resultat": "Arrivée 5-7-4-9-3-1-6-10-8-2 · n4 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C3 LYON-PARILLY",
+      "match": "PRIX FLORENCE FORNERON (8 partants)",
+      "pari": "Simple placé n°4 GEORGETTA'S WISH",
+      "cote": 5.6,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-6-3-8-1-4-7-5 · n4 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C2 PAU",
+      "match": "PRIX DE GABASTON (9 partants)",
+      "pari": "Simple placé n°9 GRITTI",
+      "cote": 1.1,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 0.9,
+      "retour": 9.9,
+      "resultat": "Arrivée 2-3-9-1-6-4-5-8-7 · n9 place, rapport officiel PMU 1.10"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C2 LYON-PARILLY",
+      "match": "PRIX MARINA JACQUIN (7 partants)",
+      "pari": "Simple placé n°7 ALTOSTRATUS",
+      "cote": 1.9,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-5-6-2-3-7-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R3C1 PAU",
+      "match": "PRIX D'ORTHEZ (10 partants)",
+      "pari": "Simple placé n°6 MISS MOSS",
+      "cote": 7.1,
+      "mise": 9.0,
+      "statut": "Perdu",
+      "net": -9.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-2-9-5-6-1-7-8-4-10 · n6 hors des places"
+     },
+     {
+      "date": "2026-11-28",
+      "sport": "PMU",
+      "competition": "R2C1 LYON-PARILLY",
+      "match": "PRIX JULES MORGAN (9 partants)",
+      "pari": "Simple placé n°1 LAZZAR",
+      "cote": 1.1,
+      "mise": 9.0,
+      "statut": "Gagné",
+      "net": 0.9,
+      "retour": 9.9,
+      "resultat": "Arrivée 4-7-1-2-5-6-9-8-3 · n1 place, rapport officiel PMU 1.10"
+     },
      {
       "date": "2026-11-27",
       "sport": "PMU",
