@@ -75,12 +75,15 @@
   }
 
   function nomD(r) { return r.nom + (r.disciplines ? " (" + r.disciplines + ")" : ""); }
-  function nd(r) { return '<div class="empty">Pas encore de données' + (r.raison && r.raison !== "pas encore de données" ? " (" + esc(r.raison) + ")" : "") + "</div>"; }
+  function nd(r) {
+    if (r.raison === "en pause") return '<div class="empty">En pause</div>';
+    return '<div class="empty">Pas encore de données' + (r.raison && r.raison !== "pas encore de données" ? " (" + esc(r.raison) + ")" : "") + "</div>";
+  }
 
   // ---- liste ----
   function mt5Card(r) {
     var h = '<a class="card tap" href="#/mt5/' + encodeURIComponent(r.nom) + '"><div class="top"><div><div class="name">' + esc(nomD(r)) +
-      '<span class="tag demo">DÉMO</span>' + (r.simulation ? '<span class="tag">SIMULATION</span>' : "") + '</div><div class="desc">' + esc(r.desc) + "</div></div>";
+      '<span class="tag demo">DÉMO</span>' + (r.simulation ? '<span class="tag">SIMULATION</span>' : "") + (r.raison === "en pause" ? '<span class="tag">EN PAUSE</span>' : "") + '</div><div class="desc">' + esc(r.desc) + "</div></div>";
     if (!r.ok) return h + '<div class="chev">›</div></div>' + nd(r) + "</a>";
     var s = r.stats[periode] || {};
     h += '<div class="big ' + cls(s.pnl) + '">' + eur(s.pnl, true) + "<small>" + pct(s.pct) + '</small></div><div class="chev">›</div></div>';
