@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated_at": "2026-12-05T00:42:32+01:00",
- "updated_label": "05/12/2026 à 00:42 (heure de Paris)",
+ "updated_at": "2026-12-06T00:39:05+01:00",
+ "updated_label": "06/12/2026 à 00:39 (heure de Paris)",
  "periodes": [
   {
    "id": "jour",
    "label": "Aujourd'hui",
-   "depuis": "2026-12-05"
+   "depuis": "2026-12-06"
   },
   {
    "id": "semaine",
@@ -24,7 +24,7 @@
    "depuis": "2026-01-01"
   }
  ],
- "tour_lue_le": "2026-12-05T00:42:27+01:00",
+ "tour_lue_le": "2026-12-06T00:38:57+01:00",
  "mt5": [
   {
    "nom": "Swing",
@@ -311,6 +311,12 @@
      {
       "jour": "2026-12-05",
       "lu_le": "2026-12-05T00:42:27+01:00",
+      "solde": 3025.16,
+      "equite": 3025.16
+     },
+     {
+      "jour": "2026-12-06",
+      "lu_le": "2026-12-06T00:38:57+01:00",
       "solde": 3025.16,
       "equite": 3025.16
      }
@@ -672,6 +678,12 @@
       "lu_le": "2026-12-05T00:42:27+01:00",
       "solde": 3035.87,
       "equite": 3035.87
+     },
+     {
+      "jour": "2026-12-06",
+      "lu_le": "2026-12-06T00:38:57+01:00",
+      "solde": 3035.87,
+      "equite": 3035.87
      }
     ],
     "trades": [
@@ -858,7 +870,7 @@
    "positions": 0,
    "positions_detail": null,
    "simulation": false,
-   "dernier_passage": "05/12/2026 00:42",
+   "dernier_passage": "06/12/2026 00:38",
    "stats": {
     "jour": {
      "trades": 0,
@@ -1203,6 +1215,12 @@
       "lu_le": "2026-12-05T00:42:27+01:00",
       "solde": 3220.15,
       "equite": 3220.15
+     },
+     {
+      "jour": "2026-12-06",
+      "lu_le": "2026-12-06T00:38:57+01:00",
+      "solde": 3220.15,
+      "equite": 3220.15
      }
     ],
     "trades": [
@@ -1379,85 +1397,85 @@
    "desc": "Robot Gemini sur la tour (cotes Winamax)",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "05/12/2026 00:37 (Paris)",
+   "dernier_passage": "06/12/2026 00:37 (Paris)",
    "ok": true,
    "stats": {
     "jour": {
-     "paris": 7,
+     "paris": 0,
      "gagnes": 0,
      "perdus": 0,
      "annules": 0,
-     "attente": 7,
-     "mise": 412.0,
+     "attente": 0,
+     "mise": 0,
      "mise_reglee": 0,
      "net": 0,
      "roi": null
     },
     "semaine": {
      "paris": 44,
-     "gagnes": 14,
-     "perdus": 13,
-     "annules": 4,
-     "attente": 13,
+     "gagnes": 17,
+     "perdus": 16,
+     "annules": 6,
+     "attente": 5,
      "mise": 2472.0,
-     "mise_reglee": 1660.0,
-     "net": -549.6,
-     "roi": -33.11
+     "mise_reglee": 2172.0,
+     "net": -724.2,
+     "roi": -33.34
     },
     "mois": {
      "paris": 36,
-     "gagnes": 12,
-     "perdus": 11,
-     "annules": 0,
-     "attente": 13,
+     "gagnes": 15,
+     "perdus": 14,
+     "annules": 2,
+     "attente": 5,
      "mise": 2060.0,
-     "mise_reglee": 1248.0,
-     "net": -494.6,
-     "roi": -39.63
+     "mise_reglee": 1760.0,
+     "net": -669.2,
+     "roi": -38.02
     },
     "annee": {
      "paris": 226,
-     "gagnes": 95,
-     "perdus": 63,
-     "annules": 54,
-     "attente": 14,
+     "gagnes": 98,
+     "perdus": 66,
+     "annules": 56,
+     "attente": 6,
      "mise": 17078.0,
-     "mise_reglee": 16166.0,
-     "net": -2088.6,
-     "roi": -12.92
+     "mise_reglee": 16678.0,
+     "net": -2263.2,
+     "roi": -13.57
     },
     "total": {
      "paris": 226,
-     "gagnes": 95,
-     "perdus": 63,
-     "annules": 54,
-     "attente": 14,
+     "gagnes": 98,
+     "perdus": 66,
+     "annules": 56,
+     "attente": 6,
      "mise": 17078.0,
-     "mise_reglee": 16166.0,
-     "net": -2088.6,
-     "roi": -12.92
+     "mise_reglee": 16678.0,
+     "net": -2263.2,
+     "roi": -13.57
     }
    },
    "detail": {
     "resume": {
      "nb": 226,
-     "gagnes": 95,
-     "perdus": 63,
-     "annules": 54,
-     "attente": 14,
+     "gagnes": 98,
+     "perdus": 66,
+     "annules": 56,
+     "attente": 6,
      "mise": 17078.0,
-     "mise_reglee": 16166.0,
-     "net": -2088.6,
-     "roi": -12.92,
+     "mise_reglee": 16678.0,
+     "net": -2263.2,
+     "roi": -13.57,
      "winrate": 60
     },
     "serie": {
-     "type": "Perdu",
-     "n": 1
+     "type": "Gagné",
+     "n": 2
     },
     "serie_jours": {
      "type": "négatif",
-     "n": 2
+     "n": 3
     },
     "courbe": [
      {
@@ -1590,7 +1608,11 @@
      },
      {
       "t": "2026-12-04",
-      "v": -2088.6
+      "v": -2084.6
+     },
+     {
+      "t": "2026-12-05",
+      "v": -2263.2
      }
     ],
     "courbe_type": "net cumulé",
@@ -1601,17 +1623,17 @@
       "jour": "2026-12-05",
       "nb": 7,
       "mise": 412.0,
-      "net": 0.0,
-      "regles": 0,
-      "attente": 7
+      "net": -178.6,
+      "regles": 5,
+      "attente": 2
      },
      {
       "jour": "2026-12-04",
       "nb": 8,
       "mise": 412.0,
-      "net": -18.5,
-      "regles": 5,
-      "attente": 3
+      "net": -14.5,
+      "regles": 6,
+      "attente": 2
      },
      {
       "jour": "2026-12-03",
@@ -1634,8 +1656,8 @@
       "nb": 7,
       "mise": 412.0,
       "net": -112.5,
-      "regles": 5,
-      "attente": 2
+      "regles": 7,
+      "attente": 0
      },
      {
       "jour": "2026-11-30",
@@ -1875,53 +1897,53 @@
       "sport": "Football",
       "nb": 48,
       "gagnes": 27,
-      "perdus": 13,
-      "annules": 5,
-      "attente": 3,
+      "perdus": 15,
+      "annules": 6,
+      "attente": 0,
       "mise": 3340.0,
-      "mise_reglee": 3140.0,
-      "net": -220.1,
-      "roi": -7.01,
-      "winrate": 68
+      "mise_reglee": 3340.0,
+      "net": -320.1,
+      "roi": -9.58,
+      "winrate": 64
      },
      {
       "sport": "Hockey",
       "nb": 44,
-      "gagnes": 11,
+      "gagnes": 12,
       "perdus": 6,
-      "annules": 21,
-      "attente": 6,
+      "annules": 22,
+      "attente": 4,
       "mise": 3030.0,
-      "mise_reglee": 2730.0,
-      "net": -66.6,
-      "roi": -2.44,
-      "winrate": 65
+      "mise_reglee": 2830.0,
+      "net": -40.6,
+      "roi": -1.43,
+      "winrate": 67
      },
      {
       "sport": "Basket",
       "nb": 41,
-      "gagnes": 18,
+      "gagnes": 19,
       "perdus": 6,
       "annules": 15,
-      "attente": 2,
+      "attente": 1,
       "mise": 3000.0,
-      "mise_reglee": 2800.0,
-      "net": -23.5,
-      "roi": -0.84,
-      "winrate": 75
+      "mise_reglee": 2900.0,
+      "net": -19.5,
+      "roi": -0.67,
+      "winrate": 76
      },
      {
       "sport": "PMU",
       "nb": 39,
       "gagnes": 17,
-      "perdus": 19,
+      "perdus": 20,
       "annules": 1,
-      "attente": 2,
+      "attente": 1,
       "mise": 3200.0,
-      "mise_reglee": 3000.0,
-      "net": -515.0,
-      "roi": -17.17,
-      "winrate": 47
+      "mise_reglee": 3100.0,
+      "net": -615.0,
+      "roi": -19.84,
+      "winrate": 46
      },
      {
       "sport": "Tennis",
@@ -1952,15 +1974,15 @@
      {
       "sport": "Quinté+ 6 chevaux",
       "nb": 7,
-      "gagnes": 2,
+      "gagnes": 3,
       "perdus": 4,
       "annules": 0,
-      "attente": 1,
+      "attente": 0,
       "mise": 84.0,
-      "mise_reglee": 72.0,
-      "net": -32.6,
-      "roi": -45.28,
-      "winrate": 33
+      "mise_reglee": 84.0,
+      "net": -37.2,
+      "roi": -44.29,
+      "winrate": 43
      },
      {
       "sport": "Quinté+ 7 chevaux",
@@ -1998,10 +2020,10 @@
       "pari": "Quinté+ combiné 6 chevaux (6 x 2 €) : 13 JACK DES ASS - 11 JERENAL D'HAMELINE - 6 JOKER GES - 3 JUANA DE SEY - 5 INTERIM BOY - 15 JASMINE DE VAU (Quinté+ combiné 6)",
       "cote": null,
       "mise": 12.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Gagné",
+      "net": -4.6,
+      "retour": 7.4,
+      "resultat": "arrivee 11-15-13-1-6 ; 4/5 des 5 premiers dans mes 6 ; gagnant : e-Bonus 4sur5 x2 (2.60 EUR), e-Bonus 3 x1 (2.20 EUR) ; retour 7.40 EUR pour 12 EUR"
      },
      {
       "date": "2026-12-05",
@@ -2014,7 +2036,7 @@
       "statut": "En attente",
       "net": null,
       "retour": null,
-      "resultat": null
+      "resultat": "non vérifié par le robot"
      },
      {
       "date": "2026-12-05",
@@ -2024,10 +2046,10 @@
       "pari": "St. Louis Blues (Résultat) (simple)",
       "cote": 1.52,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Gagné",
+      "net": 26.0,
+      "retour": 76.0,
+      "resultat": "3:0"
      },
      {
       "date": "2026-12-05",
@@ -2050,10 +2072,10 @@
       "pari": "Simple placé n7 NEL OF THE VALLEY (Simple gagnant / simple placé) (simple)",
       "cote": null,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Perdu",
+      "net": -100.0,
+      "retour": 0.0,
+      "resultat": "arrivée 6-2-1-3-7"
      },
      {
       "date": "2026-12-05",
@@ -2063,10 +2085,10 @@
       "pari": "Saint-Étienne (Résultat) (simple)",
       "cote": 1.72,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "0:0"
      },
      {
       "date": "2026-12-05",
@@ -2076,10 +2098,10 @@
       "pari": "Lille (Résultat) (simple)",
       "cote": 1.38,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "1:1"
      },
      {
       "date": "2026-12-04",
@@ -2128,10 +2150,10 @@
       "pari": "Olympiakos (Vainqueur) (simple)",
       "cote": 1.04,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Gagné",
+      "net": 4.0,
+      "retour": 104.0,
+      "resultat": "97-81"
      },
      {
       "date": "2026-12-04",
@@ -2401,10 +2423,10 @@
       "pari": "Rouen (Résultat) (simple)",
       "cote": 1.32,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 50.0,
+      "resultat": null
      },
      {
       "date": "2026-12-01",
@@ -2453,10 +2475,10 @@
       "pari": "Pays-Bas (F) (Résultat) (simple)",
       "cote": 1.17,
       "mise": 100.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 100.0,
+      "resultat": null
      },
      {
       "date": "2026-11-30",
@@ -4937,7 +4959,7 @@
    "desc": "Tous sports sur la tour, 100 € par sport et par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "05/12/2026 00:33 (Paris)",
+   "dernier_passage": "06/12/2026 00:33 (Paris)",
    "ok": true,
    "stats": {
     "jour": {
@@ -4952,70 +4974,70 @@
      "roi": null
     },
     "semaine": {
-     "paris": 20,
-     "gagnes": 6,
-     "perdus": 12,
+     "paris": 24,
+     "gagnes": 7,
+     "perdus": 16,
      "annules": 1,
-     "attente": 1,
-     "mise": 1000.0,
-     "mise_reglee": 950.0,
-     "net": -226.5,
-     "roi": -23.84
+     "attente": 0,
+     "mise": 1200.0,
+     "mise_reglee": 1200.0,
+     "net": -396.5,
+     "roi": -33.04
     },
     "mois": {
-     "paris": 16,
-     "gagnes": 5,
-     "perdus": 9,
+     "paris": 20,
+     "gagnes": 6,
+     "perdus": 13,
      "annules": 1,
-     "attente": 1,
-     "mise": 800.0,
-     "mise_reglee": 750.0,
-     "net": -156.5,
-     "roi": -20.87
+     "attente": 0,
+     "mise": 1000.0,
+     "mise_reglee": 1000.0,
+     "net": -326.5,
+     "roi": -32.65
     },
     "annee": {
-     "paris": 242,
-     "gagnes": 105,
-     "perdus": 76,
+     "paris": 246,
+     "gagnes": 106,
+     "perdus": 80,
      "annules": 60,
-     "attente": 1,
-     "mise": 12200.0,
-     "mise_reglee": 12150.0,
-     "net": -705.0,
-     "roi": -5.8
+     "attente": 0,
+     "mise": 12400.0,
+     "mise_reglee": 12400.0,
+     "net": -875.0,
+     "roi": -7.06
     },
     "total": {
-     "paris": 242,
-     "gagnes": 105,
-     "perdus": 76,
+     "paris": 246,
+     "gagnes": 106,
+     "perdus": 80,
      "annules": 60,
-     "attente": 1,
-     "mise": 12200.0,
-     "mise_reglee": 12150.0,
-     "net": -705.0,
-     "roi": -5.8
+     "attente": 0,
+     "mise": 12400.0,
+     "mise_reglee": 12400.0,
+     "net": -875.0,
+     "roi": -7.06
     }
    },
    "detail": {
     "resume": {
-     "nb": 242,
-     "gagnes": 105,
-     "perdus": 76,
+     "nb": 246,
+     "gagnes": 106,
+     "perdus": 80,
      "annules": 60,
-     "attente": 1,
-     "mise": 12200.0,
-     "mise_reglee": 12150.0,
-     "net": -705.0,
-     "roi": -5.8,
-     "winrate": 58
+     "attente": 0,
+     "mise": 12400.0,
+     "mise_reglee": 12400.0,
+     "net": -875.0,
+     "roi": -7.06,
+     "winrate": 57
     },
     "serie": {
      "type": "Perdu",
-     "n": 2
+     "n": 3
     },
     "serie_jours": {
-     "type": "positif",
-     "n": 1
+     "type": "négatif",
+     "n": 2
     },
     "courbe": [
      {
@@ -5148,20 +5170,32 @@
      },
      {
       "t": "2026-12-04",
-      "v": 3295.0
+      "v": 3245.0
+     },
+     {
+      "t": "2026-12-05",
+      "v": 3125.0
      }
     ],
     "courbe_type": "cagnotte",
     "depart": 4000.0,
-    "cagnotte": 3295.0,
+    "cagnotte": 3125.0,
     "par_jour": [
+     {
+      "jour": "2026-12-05",
+      "nb": 4,
+      "mise": 200.0,
+      "net": -120.0,
+      "regles": 4,
+      "attente": 0
+     },
      {
       "jour": "2026-12-04",
       "nb": 4,
       "mise": 200.0,
-      "net": -45.0,
-      "regles": 3,
-      "attente": 1
+      "net": -95.0,
+      "regles": 4,
+      "attente": 0
      },
      {
       "jour": "2026-12-03",
@@ -5423,29 +5457,29 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 65,
-      "gagnes": 34,
-      "perdus": 30,
+      "nb": 67,
+      "gagnes": 35,
+      "perdus": 31,
       "annules": 1,
       "attente": 0,
-      "mise": 3200.0,
-      "mise_reglee": 3200.0,
-      "net": 52.0,
-      "roi": 1.62,
+      "mise": 3300.0,
+      "mise_reglee": 3300.0,
+      "net": 32.0,
+      "roi": 0.97,
       "winrate": 53
      },
      {
       "sport": "Foot",
-      "nb": 62,
+      "nb": 64,
       "gagnes": 26,
-      "perdus": 18,
+      "perdus": 21,
       "annules": 17,
-      "attente": 1,
-      "mise": 3100.0,
-      "mise_reglee": 3050.0,
-      "net": -170.0,
-      "roi": -5.57,
-      "winrate": 59
+      "attente": 0,
+      "mise": 3200.0,
+      "mise_reglee": 3200.0,
+      "net": -320.0,
+      "roi": -10.0,
+      "winrate": 55
      },
      {
       "sport": "Basket",
@@ -5489,6 +5523,58 @@
     ],
     "paris": [
      {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C2 CRAON",
+      "match": "PRIX VIGI PRO SECURITE (PRIX JEAN COUTURIE) (plat, 2400 m, 9 partants)",
+      "pari": "Simple gagnant (G<num>) ou simple place (P<num>) : Simple place n4 NEIPA",
+      "cote": 0.0,
+      "mise": 50.0,
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "n4 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "Foot",
+      "competition": "Ligue 1",
+      "match": "Paris FC - Le Mans",
+      "pari": "Resultat du match (1N2, temps reglementaire) : Paris FC",
+      "cote": 1.35,
+      "mise": 50.0,
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "score 0-0"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "Foot",
+      "competition": "Liga Portugal",
+      "match": "Santa Clara - FC Porto",
+      "pari": "Resultat du match (1N2, temps reglementaire) : FC Porto",
+      "cote": 1.35,
+      "mise": 50.0,
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "score 2-2"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C1 CRAON",
+      "match": "PRIX TECHDESIGN (PRIX DE COULAINES) (plat, 2400 m, 7 partants)",
+      "pari": "Simple gagnant (G<num>) ou simple place (P<num>) : Simple place n2 NO DEAL",
+      "cote": 0.0,
+      "mise": 50.0,
+      "statut": "Gagné",
+      "net": 30.0,
+      "retour": 80.0,
+      "resultat": "cheval n2 place, rapport 1.60"
+     },
+     {
       "date": "2026-12-04",
       "sport": "Foot",
       "competition": "LALIGA",
@@ -5509,10 +5595,10 @@
       "pari": "Resultat du match (1N2, temps reglementaire) : Kashima Antlers",
       "cote": 1.54,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": null
+      "statut": "Perdu",
+      "net": -50.0,
+      "retour": 0.0,
+      "resultat": "score 3-2"
      },
      {
       "date": "2026-12-04",
@@ -8643,7 +8729,7 @@
    "desc": "Scores exacts (1 score par match), 100 € fictifs par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "04/12/2026 23:55",
+   "dernier_passage": "05/12/2026 23:55",
    "ok": true,
    "stats": {
     "jour": {
@@ -8658,61 +8744,61 @@
      "roi": null
     },
     "semaine": {
-     "paris": 11,
+     "paris": 13,
      "gagnes": 1,
      "perdus": 0,
-     "annules": 1,
+     "annules": 3,
+     "attente": 9,
+     "mise": 600.0,
+     "mise_reglee": 200.0,
+     "net": 72.0,
+     "roi": 36.0
+    },
+    "mois": {
+     "paris": 11,
+     "gagnes": 0,
+     "perdus": 0,
+     "annules": 2,
      "attente": 9,
      "mise": 500.0,
      "mise_reglee": 100.0,
-     "net": 72.0,
-     "roi": 72.0
-    },
-    "mois": {
-     "paris": 9,
-     "gagnes": 0,
-     "perdus": 0,
-     "annules": 0,
-     "attente": 9,
-     "mise": 400.0,
-     "mise_reglee": 0,
-     "net": 0,
-     "roi": null
+     "net": 0.0,
+     "roi": 0.0
     },
     "annee": {
-     "paris": 49,
+     "paris": 51,
      "gagnes": 11,
      "perdus": 6,
-     "annules": 23,
+     "annules": 25,
      "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "mise": 2200.0,
+     "mise_reglee": 1800.0,
      "net": 187.6,
-     "roi": 11.04
+     "roi": 10.42
     },
     "total": {
-     "paris": 49,
+     "paris": 51,
      "gagnes": 11,
      "perdus": 6,
-     "annules": 23,
+     "annules": 25,
      "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "mise": 2200.0,
+     "mise_reglee": 1800.0,
      "net": 187.6,
-     "roi": 11.04
+     "roi": 10.42
     }
    },
    "detail": {
     "resume": {
-     "nb": 49,
+     "nb": 51,
      "gagnes": 11,
      "perdus": 6,
-     "annules": 23,
+     "annules": 25,
      "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "mise": 2200.0,
+     "mise_reglee": 1800.0,
      "net": 187.6,
-     "roi": 11.04,
+     "roi": 10.42,
      "winrate": 65
     },
     "serie": {
@@ -8720,7 +8806,7 @@
      "n": 2
     },
     "serie_jours": {
-     "type": "positif",
+     "type": "nul",
      "n": 1
     },
     "courbe": [
@@ -8791,12 +8877,24 @@
      {
       "t": "2026-11-30",
       "v": 187.6
+     },
+     {
+      "t": "2026-12-01",
+      "v": 187.6
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-12-05",
+      "nb": 2,
+      "mise": 100.0,
+      "net": 0.0,
+      "regles": 0,
+      "attente": 2
+     },
      {
       "jour": "2026-12-04",
       "nb": 3,
@@ -8826,8 +8924,8 @@
       "nb": 2,
       "mise": 100.0,
       "net": 0.0,
-      "regles": 0,
-      "attente": 2
+      "regles": 2,
+      "attente": 0
      },
      {
       "jour": "2026-11-30",
@@ -8969,15 +9067,15 @@
     "par_sport": [
      {
       "sport": "Volley",
-      "nb": 35,
+      "nb": 37,
       "gagnes": 4,
       "perdus": 3,
-      "annules": 19,
+      "annules": 21,
       "attente": 9,
-      "mise": 1543.0,
-      "mise_reglee": 1143.0,
+      "mise": 1643.0,
+      "mise_reglee": 1243.0,
       "net": 58.0,
-      "roi": 5.07,
+      "roi": 4.67,
       "winrate": 57
      },
      {
@@ -9009,6 +9107,32 @@
     ],
     "paris": [
      {
+      "date": "2026-12-05",
+      "sport": "Volley",
+      "competition": "TAURON Liga",
+      "match": "Asseco Rzeszów - Cuprum Lubin",
+      "pari": "Score exact 3-0",
+      "cote": 1.72,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "Volley",
+      "competition": "Efeler Ligi",
+      "match": "Fenerbahçe - Onikisubat Bld",
+      "pari": "Score exact 3-0",
+      "cote": 1.66,
+      "mise": 50.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
       "date": "2026-12-04",
       "sport": "Volley",
       "competition": "A1",
@@ -9032,7 +9156,7 @@
       "statut": "En attente",
       "net": null,
       "retour": null,
-      "resultat": null
+      "resultat": "non vérifié par le robot"
      },
      {
       "date": "2026-12-04",
@@ -9107,10 +9231,10 @@
       "pari": "Score exact 3-1",
       "cote": 2.5,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 50.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-12-01",
@@ -9120,10 +9244,10 @@
       "pari": "Score exact 3-0",
       "cote": 2.1,
       "mise": 50.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 50.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-30",
@@ -9654,7 +9778,7 @@
    "desc": "Scores exacts (1 score par match), 100 € fictifs par jour",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "04/12/2026 23:50",
+   "dernier_passage": "05/12/2026 23:50",
    "ok": true,
    "stats": {
     "jour": {
@@ -9669,61 +9793,61 @@
      "roi": null
     },
     "semaine": {
-     "paris": 10,
+     "paris": 13,
      "gagnes": 1,
      "perdus": 0,
-     "annules": 0,
-     "attente": 9,
-     "mise": 500.0,
-     "mise_reglee": 100.0,
+     "annules": 2,
+     "attente": 10,
+     "mise": 600.0,
+     "mise_reglee": 170.0,
      "net": 120.0,
-     "roi": 120.0
+     "roi": 70.59
     },
     "mois": {
-     "paris": 9,
+     "paris": 12,
      "gagnes": 0,
      "perdus": 0,
-     "annules": 0,
-     "attente": 9,
-     "mise": 400.0,
-     "mise_reglee": 0,
-     "net": 0,
-     "roi": null
+     "annules": 2,
+     "attente": 10,
+     "mise": 500.0,
+     "mise_reglee": 70.0,
+     "net": 0.0,
+     "roi": 0.0
     },
     "annee": {
-     "paris": 37,
+     "paris": 40,
      "gagnes": 4,
      "perdus": 3,
-     "annules": 21,
-     "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "annules": 23,
+     "attente": 10,
+     "mise": 2200.0,
+     "mise_reglee": 1770.0,
      "net": 39.0,
-     "roi": 2.29
+     "roi": 2.2
     },
     "total": {
-     "paris": 37,
+     "paris": 40,
      "gagnes": 4,
      "perdus": 3,
-     "annules": 21,
-     "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "annules": 23,
+     "attente": 10,
+     "mise": 2200.0,
+     "mise_reglee": 1770.0,
      "net": 39.0,
-     "roi": 2.29
+     "roi": 2.2
     }
    },
    "detail": {
     "resume": {
-     "nb": 37,
+     "nb": 40,
      "gagnes": 4,
      "perdus": 3,
-     "annules": 21,
-     "attente": 9,
-     "mise": 2100.0,
-     "mise_reglee": 1700.0,
+     "annules": 23,
+     "attente": 10,
+     "mise": 2200.0,
+     "mise_reglee": 1770.0,
      "net": 39.0,
-     "roi": 2.29,
+     "roi": 2.2,
      "winrate": 57
     },
     "serie": {
@@ -9802,12 +9926,24 @@
      {
       "t": "2026-11-30",
       "v": 39.0
+     },
+     {
+      "t": "2026-12-01",
+      "v": 39.0
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-12-05",
+      "nb": 3,
+      "mise": 100.0,
+      "net": 0.0,
+      "regles": 0,
+      "attente": 3
+     },
      {
       "jour": "2026-12-04",
       "nb": 2,
@@ -9837,8 +9973,8 @@
       "nb": 3,
       "mise": 100.0,
       "net": 0.0,
-      "regles": 0,
-      "attente": 3
+      "regles": 2,
+      "attente": 1
      },
      {
       "jour": "2026-11-30",
@@ -9980,15 +10116,15 @@
     "par_sport": [
      {
       "sport": "Volley",
-      "nb": 35,
+      "nb": 38,
       "gagnes": 3,
       "perdus": 2,
-      "annules": 21,
-      "attente": 9,
-      "mise": 2000.0,
-      "mise_reglee": 1600.0,
+      "annules": 23,
+      "attente": 10,
+      "mise": 2100.0,
+      "mise_reglee": 1670.0,
       "net": 47.0,
-      "roi": 2.94,
+      "roi": 2.81,
       "winrate": 60
      },
      {
@@ -10007,6 +10143,45 @@
     ],
     "paris": [
      {
+      "date": "2026-12-05",
+      "sport": "Volley",
+      "competition": "Liga Iberdrola (F)",
+      "match": "CV Melilla (F) - Santa Cruz Cuesta Piedra (F)",
+      "pari": "Score exact 3-0",
+      "cote": 2.25,
+      "mise": 25.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "Volley",
+      "competition": "Efeler Ligi",
+      "match": "TFL Altekma - Sultanbeyli Bld",
+      "pari": "Score exact 3-0",
+      "cote": 3.25,
+      "mise": 35.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "Volley",
+      "competition": "Efeler Ligi",
+      "match": "Istanbul Genclik Spor - Corum Sungurlu Bld",
+      "pari": "Score exact 3-0",
+      "cote": 3.1,
+      "mise": 40.0,
+      "statut": "En attente",
+      "net": null,
+      "retour": null,
+      "resultat": "non vérifié par le robot"
+     },
+     {
       "date": "2026-12-04",
       "sport": "Volley",
       "competition": "Superliga (F)",
@@ -10017,7 +10192,7 @@
       "statut": "En attente",
       "net": null,
       "retour": null,
-      "resultat": null
+      "resultat": "non vérifié par le robot"
      },
      {
       "date": "2026-12-04",
@@ -10105,10 +10280,10 @@
       "pari": "Score exact 3-0",
       "cote": 2.1,
       "mise": 35.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 35.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-12-01",
@@ -10118,10 +10293,10 @@
       "pari": "Score exact 0-3",
       "cote": 2.1,
       "mise": 35.0,
-      "statut": "En attente",
-      "net": null,
-      "retour": null,
-      "resultat": "non vérifié par le robot"
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 35.0,
+      "resultat": "score introuvable apres 4 jours : mise rendue"
      },
      {
       "date": "2026-11-30",
@@ -10496,7 +10671,7 @@
    "desc": "Toutes les courses PMU du jour, 500 € fictifs par jour · hors compétition",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "04/12/2026 23:40",
+   "dernier_passage": "05/12/2026 23:40",
    "hors_competition": true,
    "ok": true,
    "stats": {
@@ -10512,70 +10687,70 @@
      "roi": null
     },
     "semaine": {
-     "paris": 65,
-     "gagnes": 33,
-     "perdus": 29,
+     "paris": 83,
+     "gagnes": 44,
+     "perdus": 36,
      "annules": 3,
      "attente": 0,
-     "mise": 780.0,
-     "mise_reglee": 780.0,
-     "net": 53.4,
-     "roi": 6.85
+     "mise": 996.0,
+     "mise_reglee": 996.0,
+     "net": 57.0,
+     "roi": 5.72
     },
     "mois": {
-     "paris": 51,
-     "gagnes": 24,
-     "perdus": 24,
+     "paris": 69,
+     "gagnes": 35,
+     "perdus": 31,
      "annules": 3,
      "attente": 0,
-     "mise": 612.0,
-     "mise_reglee": 612.0,
-     "net": -10.2,
-     "roi": -1.67
+     "mise": 828.0,
+     "mise_reglee": 828.0,
+     "net": -6.6,
+     "roi": -0.8
     },
     "annee": {
-     "paris": 927,
-     "gagnes": 431,
-     "perdus": 462,
+     "paris": 945,
+     "gagnes": 442,
+     "perdus": 469,
      "annules": 34,
      "attente": 0,
-     "mise": 8266.0,
-     "mise_reglee": 8266.0,
-     "net": -389.65,
-     "roi": -4.71
+     "mise": 8482.0,
+     "mise_reglee": 8482.0,
+     "net": -386.05,
+     "roi": -4.55
     },
     "total": {
-     "paris": 927,
-     "gagnes": 431,
-     "perdus": 462,
+     "paris": 945,
+     "gagnes": 442,
+     "perdus": 469,
      "annules": 34,
      "attente": 0,
-     "mise": 8266.0,
-     "mise_reglee": 8266.0,
-     "net": -389.65,
-     "roi": -4.71
+     "mise": 8482.0,
+     "mise_reglee": 8482.0,
+     "net": -386.05,
+     "roi": -4.55
     }
    },
    "detail": {
     "resume": {
-     "nb": 927,
-     "gagnes": 431,
-     "perdus": 462,
+     "nb": 945,
+     "gagnes": 442,
+     "perdus": 469,
      "annules": 34,
      "attente": 0,
-     "mise": 8266.0,
-     "mise_reglee": 8266.0,
-     "net": -389.65,
-     "roi": -4.71,
-     "winrate": 48
+     "mise": 8482.0,
+     "mise_reglee": 8482.0,
+     "net": -386.05,
+     "roi": -4.55,
+     "winrate": 49
     },
     "serie": {
      "type": "Gagné",
-     "n": 2
+     "n": 4
     },
     "serie_jours": {
-     "type": "négatif",
-     "n": 2
+     "type": "positif",
+     "n": 1
     },
     "courbe": [
      {
@@ -10657,12 +10832,24 @@
      {
       "t": "2026-12-04",
       "v": -389.65
+     },
+     {
+      "t": "2026-12-05",
+      "v": -386.05
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-12-05",
+      "nb": 18,
+      "mise": 216.0,
+      "net": 3.6,
+      "regles": 18,
+      "attente": 0
+     },
      {
       "jour": "2026-12-04",
       "nb": 13,
@@ -10827,19 +11014,253 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 927,
-      "gagnes": 431,
-      "perdus": 462,
+      "nb": 945,
+      "gagnes": 442,
+      "perdus": 469,
       "annules": 34,
       "attente": 0,
-      "mise": 8266.0,
-      "mise_reglee": 8266.0,
-      "net": -389.65,
-      "roi": -4.71,
-      "winrate": 48
+      "mise": 8482.0,
+      "mise_reglee": 8482.0,
+      "net": -386.05,
+      "roi": -4.55,
+      "winrate": 49
      }
     ],
     "paris": [
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C11 GULFSTREAM PARK",
+      "match": "ALLOWANCE OPTIONAL CLAIMING 1600M (8 partants)",
+      "pari": "Simple placé n°3 TIME PASSES",
+      "cote": 1.4,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 4.8,
+      "retour": 16.8,
+      "resultat": "Arrivée 3-1-7-5-2-8-4 · n3 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R5C4 CHILE",
+      "match": "MAPORAL S. (9 partants)",
+      "pari": "Simple placé n°3 TREMENDO MACHO",
+      "cote": 1.3,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 3.6,
+      "retour": 15.6,
+      "resultat": "Arrivée 8-3-5-4-2-1-9-6-7 · n3 place, rapport officiel PMU 1.30"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C4 GULFSTREAM PARK",
+      "match": "MAIDEN SPECIAL WEIGHT 1600M (6 partants)",
+      "pari": "Simple placé n°3 QUALITY GRAY",
+      "cote": 1.6,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 7.2,
+      "retour": 19.2,
+      "resultat": "Arrivée 3-4-6-1-2-5 · n3 place, rapport officiel PMU 1.60"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R5C3 CHILE",
+      "match": "PREMIO RASKOLNIKOV (13 partants)",
+      "pari": "Simple placé n°8 AMERICAN TRIBES",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 1-2-8-13-10-4-9-5-7-3-11 · n8 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C1 GULFSTREAM PARK",
+      "match": "CLAIMING 1600M (9 partants)",
+      "pari": "Simple placé n°3 NICKEL SAVER",
+      "cote": 5.2,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-8-7-2-3-1-5-4 · n3 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C8 VINCENNES",
+      "match": "PRIX DOYNEL DE SAINT-QUENTIN (11 partants)",
+      "pari": "Simple placé n°4 LANCIER DU GOUTIER",
+      "cote": 2.9,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 22.8,
+      "retour": 34.8,
+      "resultat": "Arrivée 5-4-6-3-8-10-11-9-1-2 · n4 place, rapport officiel PMU 2.90"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R6C7 CABOURG",
+      "match": "PRIX DE BRUCHEVILLE (GR.B) (15 partants)",
+      "pari": "Simple placé n°10 NORA DU RIED",
+      "cote": 8.1,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 13-14-12-15-3-8-11-10-6-4-5-2 · n10 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R3C7 CHANTILLY",
+      "match": "PRIX DE LA ROUTE DU MANEGE (14 partants)",
+      "pari": "Simple placé n°4 PACO",
+      "cote": 3.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 6-2-8-9-5-1-7-14-12-11-4-10-13-3 · n4 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C9 CRAON",
+      "match": "PRIX PUCES AUX JOUETS (PRIX LA CANTINE) (9 partants)",
+      "pari": "Simple placé n°8 KANDALIUS",
+      "cote": 4.3,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-4-1-5-2-6 · n8 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R3C6 CHANTILLY",
+      "match": "PRIX DU CARREFOUR DES BOULEAUX (14 partants)",
+      "pari": "Simple placé n°4 TOUESSROK",
+      "cote": 1.7,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 8.4,
+      "retour": 20.4,
+      "resultat": "Arrivée 4-3-10-1-6-7-12-2-14-13-9-8-5-11 · n4 place, rapport officiel PMU 1.70"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R7C4 SANDOWN PARK",
+      "match": "HENRY VIII NOVICES' CHASE (CLASS 1) (GRADE 1) (4 partants)",
+      "pari": "Simple placé n°3 KABRAL DU MATHAN",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 3-1-4-2 · n3 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C3 VINCENNES",
+      "match": "PRIX URGENT (13 partants)",
+      "pari": "Simple placé n°11 NOCARIO JEEP",
+      "cote": 20.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 5-10-3-7-4-8-13-9-1-6-12-2 · n11 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C2 VINCENNES",
+      "match": "PRIX DES DAHLIAS (14 partants)",
+      "pari": "Simple placé n°5 OPAL RAINBOW",
+      "cote": 6.9,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 11-13-9-4-5-3-8-6-14-12-7-1 · n5 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R6C1 CABOURG",
+      "match": "PRIX DES NARCISSES (10 partants)",
+      "pari": "Simple placé n°5 ONYX DARK",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 5-2-6-4-7 · n5 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C1 VINCENNES",
+      "match": "PRIX DE SABLE SUR SARTHE (14 partants)",
+      "pari": "Simple placé n°7 LOOKING D'AURCY",
+      "cote": 17.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 11-5-14-2-6-1-10-13-9-3-8 · n7 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R3C3 CHANTILLY",
+      "match": "PRIX DE FORMENTIN (11 partants)",
+      "pari": "Simple placé n°2 SCINTILLO",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 2-1-8-10-3-9-6-5-11-4-7 · n2 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C5 CRAON",
+      "match": "PRIX PINEAU THERMIC SYSTEM (PRIX ADO DE WARU) (15 partants)",
+      "pari": "Simple placé n°7 KHAMEPHIS GAME",
+      "cote": 3.4,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 28.8,
+      "retour": 40.8,
+      "resultat": "Arrivée 7-9-16-13-5-6-1-15-4-8-14-3-12-10-2 · n7 place, rapport officiel PMU 3.40"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R3C2 CHANTILLY",
+      "match": "PRIX DU PONCEL (10 partants)",
+      "pari": "Simple placé n°4 COLOMBY",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 1-2-4-6-9-7-10-3-5-8 · n4 place, rapport officiel PMU 1.20"
+     },
      {
       "date": "2026-12-04",
       "sport": "PMU",
@@ -22900,7 +23321,7 @@
    "desc": "Toutes les courses PMU du jour, 500 € fictifs par jour · hors compétition",
    "type": "fictif",
    "multisport": true,
-   "dernier_passage": "04/12/2026 23:35",
+   "dernier_passage": "05/12/2026 23:35",
    "hors_competition": true,
    "ok": true,
    "stats": {
@@ -22916,69 +23337,69 @@
      "roi": null
     },
     "semaine": {
-     "paris": 65,
-     "gagnes": 26,
-     "perdus": 37,
-     "annules": 2,
+     "paris": 83,
+     "gagnes": 31,
+     "perdus": 49,
+     "annules": 3,
      "attente": 0,
-     "mise": 780.0,
-     "mise_reglee": 780.0,
-     "net": 171.0,
-     "roi": 21.92
+     "mise": 996.0,
+     "mise_reglee": 996.0,
+     "net": 83.4,
+     "roi": 8.37
     },
     "mois": {
-     "paris": 51,
-     "gagnes": 19,
-     "perdus": 30,
-     "annules": 2,
+     "paris": 69,
+     "gagnes": 24,
+     "perdus": 42,
+     "annules": 3,
      "attente": 0,
-     "mise": 612.0,
-     "mise_reglee": 612.0,
-     "net": 133.8,
-     "roi": 21.86
+     "mise": 828.0,
+     "mise_reglee": 828.0,
+     "net": 46.2,
+     "roi": 5.58
     },
     "annee": {
-     "paris": 961,
-     "gagnes": 416,
-     "perdus": 512,
-     "annules": 33,
+     "paris": 979,
+     "gagnes": 421,
+     "perdus": 524,
+     "annules": 34,
      "attente": 0,
-     "mise": 7470.0,
-     "mise_reglee": 7470.0,
-     "net": -1050.8,
-     "roi": -14.07
+     "mise": 7686.0,
+     "mise_reglee": 7686.0,
+     "net": -1138.4,
+     "roi": -14.81
     },
     "total": {
-     "paris": 961,
-     "gagnes": 416,
-     "perdus": 512,
-     "annules": 33,
+     "paris": 979,
+     "gagnes": 421,
+     "perdus": 524,
+     "annules": 34,
      "attente": 0,
-     "mise": 7470.0,
-     "mise_reglee": 7470.0,
-     "net": -1050.8,
-     "roi": -14.07
+     "mise": 7686.0,
+     "mise_reglee": 7686.0,
+     "net": -1138.4,
+     "roi": -14.81
     }
    },
    "detail": {
     "resume": {
-     "nb": 961,
-     "gagnes": 416,
-     "perdus": 512,
-     "annules": 33,
+     "nb": 979,
+     "gagnes": 421,
+     "perdus": 524,
+     "annules": 34,
      "attente": 0,
-     "mise": 7470.0,
-     "mise_reglee": 7470.0,
-     "net": -1050.8,
-     "roi": -14.07,
+     "mise": 7686.0,
+     "mise_reglee": 7686.0,
+     "net": -1138.4,
+     "roi": -14.81,
      "winrate": 45
     },
     "serie": {
      "type": "Gagné",
-     "n": 3
+     "n": 1
     },
     "serie_jours": {
-     "type": "positif",
+     "type": "négatif",
      "n": 1
     },
     "courbe": [
@@ -23065,12 +23486,24 @@
      {
       "t": "2026-12-04",
       "v": -1050.8
+     },
+     {
+      "t": "2026-12-05",
+      "v": -1138.4
      }
     ],
     "courbe_type": "net cumulé",
     "depart": null,
     "cagnotte": null,
     "par_jour": [
+     {
+      "jour": "2026-12-05",
+      "nb": 18,
+      "mise": 216.0,
+      "net": -87.6,
+      "regles": 18,
+      "attente": 0
+     },
      {
       "jour": "2026-12-04",
       "nb": 13,
@@ -23243,19 +23676,253 @@
     "par_sport": [
      {
       "sport": "PMU",
-      "nb": 961,
-      "gagnes": 416,
-      "perdus": 512,
-      "annules": 33,
+      "nb": 979,
+      "gagnes": 421,
+      "perdus": 524,
+      "annules": 34,
       "attente": 0,
-      "mise": 7470.0,
-      "mise_reglee": 7470.0,
-      "net": -1050.8,
-      "roi": -14.07,
+      "mise": 7686.0,
+      "mise_reglee": 7686.0,
+      "net": -1138.4,
+      "roi": -14.81,
       "winrate": 45
      }
     ],
     "paris": [
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C11 GULFSTREAM PARK",
+      "match": "ALLOWANCE OPTIONAL CLAIMING 1600M (8 partants)",
+      "pari": "Simple placé n°3 TIME PASSES",
+      "cote": 1.4,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 4.8,
+      "retour": 16.8,
+      "resultat": "Arrivée 3-1-7-5-2-8-4 · n3 place, rapport officiel PMU 1.40"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C10 GULFSTREAM PARK",
+      "match": "HANDICAP 1650 (7 partants)",
+      "pari": "Simple placé n°3 PREVENT",
+      "cote": 7.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 1-6-3-2-7-4 · n3 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C7 GULFSTREAM PARK",
+      "match": "CLAIMING 1700M (7 partants)",
+      "pari": "Simple placé n°7 LOPING ALONG",
+      "cote": 2.6,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 4-3-5-7-6-1 · n7 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C6 GULFSTREAM PARK",
+      "match": "H. ALLEN JERKENS H. (7 partants)",
+      "pari": "Simple placé n°1 VERSUS",
+      "cote": null,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-2-6-4-1-5 · n1 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R5C5 CHILE",
+      "match": "RIO MAIPO H. (12 partants)",
+      "pari": "Simple placé n°6 ANNCIATORE",
+      "cote": null,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 2-1-9-6-11-3-5-4-7-8-10 · n6 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R8C5 GULFSTREAM PARK",
+      "match": "CLAIMING 1700M (9 partants)",
+      "pari": "Simple placé n°8 LIGHTS OF BROADWAY",
+      "cote": null,
+      "mise": 12.0,
+      "statut": "Annulé",
+      "net": 0.0,
+      "retour": 12.0,
+      "resultat": "Arrivée 4-7-1-2-6-9-5-3 · n8 non-partant"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R5C2 CHILE",
+      "match": "REBELLIN H. (9 partants)",
+      "pari": "Simple placé n°9 OBLAK",
+      "cote": null,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 1-8-2-5-3-4-9-6-7 · n9 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R5C1 CHILE",
+      "match": "RUN-RUN H. (15 partants)",
+      "pari": "Simple placé n°8 TIRATE UN PASO",
+      "cote": null,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 13-1-12-4-5-3-2-7-10-15-11-6 · n8 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C9 VINCENNES",
+      "match": "PRIX DE DARVAULT (15 partants)",
+      "pari": "Simple placé n°4 NOTRE HISTOIRE",
+      "cote": 1.8,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 9.6,
+      "retour": 21.6,
+      "resultat": "Arrivée 6-16-4-14-7-12-10-15 · n4 place, rapport officiel PMU 1.80"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R6C6 CABOURG",
+      "match": "PRIX DE BRUCHEVILLE (GR.A) (15 partants)",
+      "pari": "Simple placé n°11 NIKKI DU GLANON",
+      "cote": 5.7,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 12-10-14-1-15-13-11-6 · n11 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R6C4 CABOURG",
+      "match": "PRIX D'ANTOIGNY (16 partants)",
+      "pari": "Simple placé n°8 KARIDY DU DOME",
+      "cote": 19.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 15-13-2-10-16-7-12-5-14-1-4-3 · n8 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C9 CRAON",
+      "match": "PRIX PUCES AUX JOUETS (PRIX LA CANTINE) (9 partants)",
+      "pari": "Simple placé n°8 KANDALIUS",
+      "cote": 4.3,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 3-4-1-5-2-6 · n8 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C3 VINCENNES",
+      "match": "PRIX URGENT (13 partants)",
+      "pari": "Simple placé n°11 NOCARIO JEEP",
+      "cote": 20.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 5-10-3-7-4-8-13-9-1-6-12-2 · n11 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R3C5 CHANTILLY",
+      "match": "PRIX DU CARREFOUR DES FONDS HOUCHARD (14 partants)",
+      "pari": "Simple placé n°1 LORENZO",
+      "cote": 1.9,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 10.8,
+      "retour": 22.8,
+      "resultat": "Arrivée 1-8-2-11-9-6-3-13-4-12-10-5-14-7 · n1 place, rapport officiel PMU 1.90"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C7 CRAON",
+      "match": "PRIX RS EVENTS - MD EVENEMENTS (PRIX DE BREE) (18 partants)",
+      "pari": "Simple placé n°18 FRIPON DE BALLON",
+      "cote": 47.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 10-6-9-15-3-16-1-5-17-12-14 · n18 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R6C1 CABOURG",
+      "match": "PRIX DES NARCISSES (10 partants)",
+      "pari": "Simple placé n°5 ONYX DARK",
+      "cote": 1.2,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 2.4,
+      "retour": 14.4,
+      "resultat": "Arrivée 5-2-6-4-7 · n5 place, rapport officiel PMU 1.20"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R1C1 VINCENNES",
+      "match": "PRIX DE SABLE SUR SARTHE (14 partants)",
+      "pari": "Simple placé n°7 LOOKING D'AURCY",
+      "cote": 17.0,
+      "mise": 12.0,
+      "statut": "Perdu",
+      "net": -12.0,
+      "retour": 0.0,
+      "resultat": "Arrivée 11-5-14-2-6-1-10-13-9-3-8 · n7 hors des places"
+     },
+     {
+      "date": "2026-12-05",
+      "sport": "PMU",
+      "competition": "R2C5 CRAON",
+      "match": "PRIX PINEAU THERMIC SYSTEM (PRIX ADO DE WARU) (15 partants)",
+      "pari": "Simple placé n°7 KHAMEPHIS GAME",
+      "cote": 3.4,
+      "mise": 12.0,
+      "statut": "Gagné",
+      "net": 28.8,
+      "retour": 40.8,
+      "resultat": "Arrivée 7-9-16-13-5-6-1-15-4-8-14-3-12-10-2 · n7 place, rapport officiel PMU 3.40"
+     },
      {
       "date": "2026-12-04",
       "sport": "PMU",
